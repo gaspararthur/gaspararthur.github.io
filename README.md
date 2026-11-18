@@ -5,4 +5,4 @@ Olá! Sou o Gaspar, entusiasta na área de programação. Estudo no Instituto Fe
 Se precisar se comunicar comigo, me mande uma mensagem no Discord!
 gaspar.arthur_
 
-Meu e-mail pessoal: arthursglbr@gmail.com
+Meu e-mail pessoal: contato.gaspararthur@gmail.com
