@@ -151,6 +151,28 @@ html, body {
 #btn-blog:hover { background: rgba(255,255,255,0.04); border-color: #333; color: var(--text-2); }
 #btn-blog:focus-visible { outline: 2px solid #009aa6; outline-offset: 2px; }
 
+/* ── Seletor de idioma (PT / EN) ────────────────────────── */
+.lang-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #222;
+    background: transparent;
+    color: var(--text-3);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+.lang-switch:hover { background: rgba(255,255,255,0.04); border-color: #333; color: #009aa6; }
+.lang-switch:focus-visible { outline: 2px solid #009aa6; outline-offset: 2px; }
+
 /* ── Botão secundário (Habilidades) ────────────────────── */
 #btn-skills {
     display: flex;

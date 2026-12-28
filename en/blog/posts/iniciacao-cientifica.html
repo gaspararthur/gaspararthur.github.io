@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What is it like to do scientific research in high school? · Arthur Gaspar</title>
+    <meta name="description" content="What was it like doing science in high school?">
+    <link rel="alternate" hreflang="pt-BR" href="../../../blog/posts/iniciação-científica.html">
+    <link rel="alternate" hreflang="en" href="iniciacao-cientifica.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23009aa6'/><text y='.9em' font-size='70' x='50%' text-anchor='middle' font-family='sans-serif' fill='white'>A</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Courier+Prime&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../blog/blog.css">
+</head>
+<body>
+
+    <nav class="b-nav">
+        <a class="b-nav-brand" href="../../index.html">Arthur Gaspar</a>
+        <div class="b-nav-links">
+            <a href="../index.html">Blog</a>
+            <a href="../../../blog/posts/iniciação-científica.html" aria-label="Mudar para Português">PT</a>
+        </div>
+    </nav>
+
+    <div class="p-wrap">
+
+        <main>
+            <a class="p-back" href="../index.html">← Posts</a>
+
+            <h1 class="p-title">What is it like to do scientific research in high school?</h1>
+            <p class="p-subtitle">A reflection on my experience as a student researcher.</p>
+            <span class="p-date">JUNE 25, 2026</span>
+            <hr class="p-divider">
+
+            <article class="p-body" id="post-body">
+
+                <p>
+                    When people hear about scientific initiation, it is common to imagine an environment reserved only
+                    for university students or seasoned researchers. I used to think that way too. Today, after a few years participating
+                    in research projects at IFMA, I can say this has been one of the most transformative experiences of my academic life.
+                </p>
+                <p>I learned otherwise.</p>
+
+                <h2 id="scientific-initiation">Scientific initiation</h2>
+                <p>
+                    Doing scientific research in high school goes far beyond stepping into a lab.
+                    It is about learning to ask questions, seeking answers with method, working in teams, facing challenges,
+                    and understanding that science is built step by step, with dedication and curiosity.
+                </p>
+                <p>
+                    In my case, research opened doors I never even imagined. I had the opportunity to attend scientific events,
+                    present my work, meet researchers, learn new laboratory techniques, and develop skills that would be hard
+                    to gain solely in the classroom. Each project brought new challenges and showed me how knowledge can be
+                    used to create a real impact in society.
+                </p>
+
+                <h2 id="the-journey">The journey</h2>
+                <p>
+                    One of the most memorable moments of this journey was appearing on IFMA Cast, the official podcast of the Federal Institute of Maranhão.
+                    During the conversation, I was able to share a bit of my experience in scientific initiation, talk about the importance of research while still in high school,
+                    explain how students can enter this world, and show how science can transform the lives of those who choose to dedicate themselves to it.
+                    I also had the chance to talk about a trip to São Luís made possible by research. Beyond the academic experience, it was a time of immense learning,
+                    connecting with other students, exchanging experiences, and having fun. Another aspect I think is important to highlight is that scientific initiation programs, such as PIBIC,
+                    can offer scholarships to students. That financial support is an incentive so more young people can dedicate themselves to research and keep developing their projects.
+                </p>
+
+                <h2 id="what-comes-next">What comes next</h2>
+                <p>
+                    Along this path, I realized that scientific initiation develops much more than technical knowledge.
+                    I learned to write better, present work in public, organize projects, search scientific databases, solve problems, and work responsibly.
+                    These are skills I will carry into whatever career I choose in the future.
+                    Today, looking back, I see that accepting the invitation to join research was one of the best decisions I ever made.
+                    Scientific initiation broadened my view of education, opened new opportunities, and made me
+                    see that producing knowledge is also a way of transforming reality.
+                </p>
+
+            </article>
+        </main>
+
+        <aside class="p-toc">
+            <p class="p-toc-label">On this post</p>
+            <nav class="p-toc-nav" id="toc-nav"></nav>
+        </aside>
+
+    </div>
+
+    <script>
+        // Auto-generate TOC from article h2/h3 headings
+        const headings = document.querySelectorAll('#post-body h2, #post-body h3');
+        const tocNav   = document.getElementById('toc-nav');
+
+        headings.forEach(h => {
+            const a = document.createElement('a');
+            a.href      = '#' + h.id;
+            a.textContent = h.textContent;
+            if (h.tagName === 'H3') a.classList.add('h3');
+            tocNav.appendChild(a);
+        });
+
+        // Highlight active link on scroll
+        const io = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                const link = tocNav.querySelector(`a[href="#${e.target.id}"]`);
+                if (link) link.classList.toggle('active', e.isIntersecting);
+            });
+        }, { rootMargin: '-10% 0px -80% 0px' });
+
+        headings.forEach(h => io.observe(h));
+    </script>
+
+</body>
+</html>

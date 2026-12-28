@@ -1,0 +1,1270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arthur Gaspar</title>
+
+    <meta name="description" content="Profile of Arthur Gaspar — IFMA Chemistry Technician student, PIBIC researcher, Secretary-General of Grêmio Paulo Freire.">
+    <meta property="og:title" content="Arthur Gaspar">
+    <meta property="og:description" content="Chemistry Technician student at IFMA · PIBIC Researcher · Secretary-General of Grêmio Paulo Freire.">
+    <meta property="og:image" content="../assets/img/foto2.png">
+    <meta property="og:type" content="website">
+
+    <link rel="alternate" hreflang="pt-BR" href="../index.html">
+    <link rel="alternate" hreflang="en" href="index.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23009aa6'/><text y='.9em' font-size='70' x='50%' text-anchor='middle' font-family='sans-serif' fill='white'>A</text></svg>">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Courier+Prime&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/86ad24bcb9.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <!-- Top navigation bar -->
+    <nav id="top-nav">
+        <span class="nav-brand">Arthur Gaspar</span>
+        <div class="nav-actions">
+            <a id="btn-blog" href="blog/index.html" aria-label="View blog">
+                <i class="fa-solid fa-pen-nib" aria-hidden="true"></i>
+                <span>Blog</span>
+            </a>
+            <button id="btn-projects" aria-label="View projects">
+                <i class="fa-solid fa-flask" aria-hidden="true"></i>
+                <span id="btn-projects-label">Projects</span>
+            </button>
+            <button id="btn-skills" aria-label="View skills">
+                <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                <span id="btn-skills-label">Skills</span>
+            </button>
+            <button id="btn-switch" aria-label="View history">
+                <span id="btn-switch-label">History</span>
+                <i id="btn-switch-icon" class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+            <a class="lang-switch" href="../index.html" aria-label="Mudar para Português" title="Versão em Português">
+                <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                <span>PT</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- ── SCREEN 1: Bio ── -->
+    <div id="screen-bio" class="screen active">
+        <div class="screen-inner">
+
+            <!-- ── Left sidebar ── -->
+            <aside class="bio-sidebar">
+                <img id="avatar" src="../assets/img/foto2.png" alt="Photo of Arthur Gaspar" role="button" tabindex="0" title="Click to view stats" aria-label="View personal stats">
+
+                <div class="bio-id">
+                    <h1 id="name">Arthur Gaspar</h1>
+                    <p class="bio-title">Chemistry Student · PIBIC Researcher</p>
+                </div>
+
+                <div class="tags">
+                    <span class="tag">IFMA · Imperatriz, MA</span>
+                    <span class="tag">Coffee lover</span>
+                </div>
+
+                <nav class="sidebar-nav" aria-label="Profile sections">
+                    <a href="#section-highlights" class="sidebar-link">Highlights</a>
+                    <a href="#section-now" class="sidebar-link">Currently</a>
+                    <a href="#section-aprovacoes" class="sidebar-link">Admissions</a>
+                    <a href="#section-flu" class="sidebar-link">Fluminense</a>
+                </nav>
+
+                <!-- Spotify Now Playing -->
+                <div id="spotify-widget" class="spotify-widget" hidden aria-live="polite">
+                    <div class="spotify-art-wrap">
+                        <img id="spotify-art" src="" alt="Album cover" aria-hidden="true">
+                        <div class="spotify-bars" id="spotify-bars" aria-hidden="true">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+                    <div class="spotify-info">
+                        <span class="spotify-status" id="spotify-status">Gaspar is listening now</span>
+                        <strong class="spotify-track" id="spotify-track">—</strong>
+                        <span class="spotify-artist" id="spotify-artist">—</span>
+                    </div>
+                    <i class="fa-brands fa-spotify spotify-logo" aria-hidden="true"></i>
+                </div>
+
+                <div class="sidebar-status">
+                    <span class="now-square" aria-hidden="true">■</span>
+                    Open to projects &amp; collaborations
+                </div>
+
+                <div class="visitor-bar">
+                    <i class="fa-solid fa-eye" aria-hidden="true"></i>
+                    <span id="visitor-count">—</span>
+                    <span>visits</span>
+                </div>
+
+                <div class="sidebar-socials">
+                    <a href="https://github.com/gaspararthur" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/arthur-santana-gaspar-lima-293b7a251/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://x.com/ogaspar__" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://www.instagram.com/gaspar.arthur_/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="http://lattes.cnpq.br/1517261797918288" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Lattes CV"><i class="fa-solid fa-graduation-cap"></i></a>
+                </div>
+            </aside>
+
+            <!-- ── Main content ── -->
+            <main class="bio-content">
+
+                <!-- ── HERO: intro + highlights ── -->
+                <div class="bio-hero">
+
+                    <div class="bio-lead">
+                        <h2 class="bio-greeting">Hi! I'm Gaspar. <span aria-hidden="true">👋</span></h2>
+                        <p class="intro">
+                            Integrated Chemistry Technician student at IFMA — Imperatriz Campus since 2024,
+                            with interests in scientific research and programming. I serve as Secretary-General
+                            of the Paulo Freire Student Council and build tech projects such as Trilha ENEM, Skylix Network, and Mais Digital.
+                        </p>
+                    </div>
+
+                    <section id="section-highlights" class="section-block bio-highlights">
+                        <h2 class="section-title">Highlights</h2>
+                        <div class="cards-grid">
+
+                            <div class="card card-clickable" role="button" tabindex="0" data-modal="gremio" aria-label="View Student Council timeline">
+                                <span class="card-icon" aria-hidden="true"><i class="fa-solid fa-landmark"></i></span>
+                                <div class="card-text">
+                                    <strong>Secretary-General</strong>
+                                    <span>Grêmio Estudantil Paulo Freire · IFMA Imperatriz</span>
+                                    <span class="card-meta">since Jan 2026</span>
+                                </div>
+                                <i class="fa-solid fa-chevron-right card-arrow" aria-hidden="true"></i>
+                            </div>
+
+                            <div class="card card-clickable" role="button" tabindex="0" data-modal="pesquisa" aria-label="View research projects">
+                                <span class="card-icon" aria-hidden="true"><i class="fa-solid fa-flask"></i></span>
+                                <div class="card-text">
+                                    <strong>Student Researcher · PIBIC</strong>
+                                    <span>Toxic Plants &amp; Essential Oils</span>
+                                    <span class="card-meta">since 2024</span>
+                                </div>
+                                <i class="fa-solid fa-chevron-right card-arrow" aria-hidden="true"></i>
+                            </div>
+
+                            <div class="card card-clickable" role="button" tabindex="0" data-modal="primeiro" aria-label="View 1st place gallery">
+                                <span class="card-icon" aria-hidden="true"><i class="fa-solid fa-medal"></i></span>
+                                <div class="card-text">
+                                    <strong>1st Place</strong>
+                                    <span>Scientific Initiation Seminar · IFMA 2025</span>
+                                    <span class="card-meta">"Other" category</span>
+                                </div>
+                                <i class="fa-solid fa-chevron-right card-arrow" aria-hidden="true"></i>
+                            </div>
+
+                            <div class="card card-clickable" role="button" tabindex="0" data-modal="terceiro" aria-label="View 3rd place certificate">
+                                <span class="card-icon" aria-hidden="true"><i class="fa-solid fa-earth-americas"></i></span>
+                                <div class="card-text">
+                                    <strong>3rd Place</strong>
+                                    <span>Brazilian Geopolitics Olympiad</span>
+                                    <span class="card-meta">2026</span>
+                                </div>
+                                <i class="fa-solid fa-chevron-right card-arrow" aria-hidden="true"></i>
+                            </div>
+
+                        </div>
+                    </section>
+
+                    <!-- ── CURRENTLY ── -->
+                    <section id="section-now" class="section-block bio-now">
+                        <h2 class="section-title">Currently</h2>
+                        <div class="now-timeline">
+                            <div class="now-tl-item">
+                                <span class="now-tl-date">Jan 2026 – present</span>
+                                <strong class="now-tl-role">Secretary-General</strong>
+                                <span class="now-tl-place">Grêmio Estudantil Paulo Freire · IFMA Imperatriz</span>
+                            </div>
+                            <div class="now-tl-item">
+                                <span class="now-tl-date">2024 – present</span>
+                                <strong class="now-tl-role">Student Researcher · PIBIC</strong>
+                                <span class="now-tl-place">Toxic Plants &amp; Essential Oils · IFMA</span>
+                            </div>
+                            <div class="now-tl-item">
+                                <span class="now-tl-date">2024 – 2026</span>
+                                <strong class="now-tl-role">Chemistry Technician</strong>
+                                <span class="now-tl-place">Integrated High School · IFMA Imperatriz</span>
+                            </div>
+                        </div>
+                    </section>
+
+                </div><!-- /.bio-hero -->
+
+                <!-- ── UNIVERSITY ADMISSIONS ── -->
+                <section id="section-aprovacoes" class="section-block bio-aprovacoes">
+                    <h2 class="section-title">University Admissions</h2>
+                    <div class="aprov-grid">
+                        <div class="aprov-card">
+                            <span class="aprov-icon" aria-hidden="true"><i class="fa-solid fa-laptop-code"></i></span>
+                            <div class="aprov-text">
+                                <strong>Computer Science</strong>
+                                <span>EXATO · Entrance Exam</span>
+                            </div>
+                            <i class="fa-solid fa-circle-check aprov-check" aria-hidden="true"></i>
+                        </div>
+                        <div class="aprov-card">
+                            <span class="aprov-icon" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></span>
+                            <div class="aprov-text">
+                                <strong>Economics</strong>
+                                <span>EXATO · Entrance Exam</span>
+                            </div>
+                            <i class="fa-solid fa-circle-check aprov-check" aria-hidden="true"></i>
+                        </div>
+                        <div class="aprov-card">
+                            <span class="aprov-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
+                            <div class="aprov-text">
+                                <strong>Software Engineering</strong>
+                                <span>EXATO · Entrance Exam</span>
+                            </div>
+                            <i class="fa-solid fa-circle-check aprov-check" aria-hidden="true"></i>
+                        </div>
+                        <div class="aprov-card">
+                            <span class="aprov-icon" aria-hidden="true"><i class="fa-solid fa-bolt"></i></span>
+                            <div class="aprov-text">
+                                <strong>Electrical Engineering</strong>
+                                <span>EXATO · Entrance Exam</span>
+                            </div>
+                            <i class="fa-solid fa-circle-check aprov-check" aria-hidden="true"></i>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ── FOOTER: Fluminense (feature) ── -->
+                <div class="bio-lower">
+
+                    <section id="section-flu" class="section-block bio-flu">
+                        <h2 class="section-title">Fluminense Football Club</h2>
+                        <div class="flu-card flu-feature">
+                            <div class="flu-stripes" aria-hidden="true">
+                                <div class="flu-stripe flu-maroon"></div>
+                                <div class="flu-stripe flu-white"></div>
+                                <div class="flu-stripe flu-green"></div>
+                            </div>
+                            <div class="flu-feature-body">
+
+                                <div class="flu-feature-main">
+                                    <div class="flu-header">
+                                        <span class="flu-badge" aria-hidden="true"><i class="fa-solid fa-futbol"></i></span>
+                                        <div>
+                                            <strong class="flu-name">Tricolor das Laranjeiras</strong>
+                                            <span class="flu-sub">Rio de Janeiro · founded in 1902</span>
+                                        </div>
+                                    </div>
+                                    <p class="flu-about">
+                                        One of Brazil's most traditional football clubs, founded on July 21, 1902
+                                        in the Laranjeiras neighborhood. Known for its maroon, white, and green colors,
+                                        it plays home matches at the Maracanã. Copa Libertadores champions in 2023 and
+                                        Recopa Sudamericana champions in 2024.
+                                    </p>
+                                    <div class="flu-facts">
+                                        <div class="flu-fact">
+                                            <span class="flu-fact-label">Founded</span>
+                                            <strong class="flu-fact-value">1902</strong>
+                                        </div>
+                                        <div class="flu-fact">
+                                            <span class="flu-fact-label">Stadium</span>
+                                            <strong class="flu-fact-value">Maracanã</strong>
+                                        </div>
+                                        <div class="flu-fact">
+                                            <span class="flu-fact-label">Colors</span>
+                                            <strong class="flu-fact-value">Maroon · White · Green</strong>
+                                        </div>
+                                        <div class="flu-fact">
+                                            <span class="flu-fact-label">Derby</span>
+                                            <strong class="flu-fact-value">Fla-Flu</strong>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flu-feature-side">
+                                    <span class="flu-honors-label">Major titles</span>
+                                    <div class="flu-honors flu-honors-col">
+                                        <div class="flu-honor">
+                                            <span class="flu-honor-num">4×</span>
+                                            <span class="flu-honor-label">Brasileirão</span>
+                                        </div>
+                                        <div class="flu-honor">
+                                            <span class="flu-honor-num">1×</span>
+                                            <span class="flu-honor-label">Libertadores · 2023</span>
+                                        </div>
+                                        <div class="flu-honor">
+                                            <span class="flu-honor-num">1×</span>
+                                            <span class="flu-honor-label">Recopa · 2024</span>
+                                        </div>
+                                        <div class="flu-honor">
+                                            <span class="flu-honor-num">1×</span>
+                                            <span class="flu-honor-label">Copa do Brasil · 2007</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </section>
+
+                </div><!-- /.bio-lower -->
+
+            </main>
+
+        </div>
+    </div>
+
+    <!-- ── SCREEN 2: Projects ── -->
+    <div id="screen-projects" class="screen">
+        <div class="screen-inner">
+
+            <header class="links-header">
+                <img class="avatar-sm" src="../assets/img/foto2.png" alt="Arthur Gaspar">
+                <h2>Projects &amp; Research</h2>
+                <p class="subtitle">Scientific and technology projects</p>
+            </header>
+
+            <div class="proj-stats-row">
+                <div class="proj-stat-item">
+                    <span class="proj-stat-num" data-target="2">0</span>
+                    <span class="proj-stat-label">PIBIC Projects</span>
+                </div>
+                <div class="proj-stat-item">
+                    <span class="proj-stat-num" data-target="9">0</span>
+                    <span class="proj-stat-label">Events</span>
+                </div>
+                <div class="proj-stat-item">
+                    <span class="proj-stat-num" data-target="3">0</span>
+                    <span class="proj-stat-label">Awards</span>
+                </div>
+                <div class="proj-stat-item">
+                    <span class="proj-stat-num" data-target="900">0</span>
+                    <span class="proj-stat-label">Lab Hours</span>
+                </div>
+            </div>
+
+            <div class="proj-card card-clickable" role="button" tabindex="0" data-modal="proj1" aria-label="Open project: Botanical Survey">
+                <div class="proj-card-meta">
+                    <span class="project-status status-done">Completed</span>
+                    <span class="project-period">2024 – 2025</span>
+                    <span class="proj-type-badge">PIBIC · CNPq</span>
+                </div>
+                <h3 class="proj-card-title">Botanical Survey of Toxic Plants at IFMA</h3>
+                <p class="proj-card-desc">Identification and cataloging of plant species with toxic potential at IFMA — Imperatriz Campus, including essential oil and bioactive compound analysis.</p>
+                <div class="project-tags">
+                    <span class="project-tag">Botany</span>
+                    <span class="project-tag">Phytochemistry</span>
+                    <span class="project-tag">Toxic plants</span>
+                </div>
+                <div class="proj-card-footer">
+                    <span class="proj-award-badge"><i class="fa-solid fa-medal" aria-hidden="true"></i> 1st Place · SEMIC 2025</span>
+                    <i class="fa-solid fa-chevron-right card-arrow" aria-hidden="true"></i>
+                </div>
+            </div>
+
+            <div class="proj-card card-clickable" role="button" tabindex="0" data-modal="proj2" aria-label="Open project: Antimicrobial Activity">
+                <div class="proj-card-meta">
+                    <span class="project-status status-working">Ongoing</span>
+                    <span class="project-period">2026 – present</span>
+                    <span class="proj-type-badge">PIBIC · CNPq</span>
+                </div>
+                <h3 class="proj-card-title">Evaluation of Antimicrobial Activity of Essential Oils from "Poisonous" Plants</h3>
+                <p class="proj-card-desc">Investigation of antimicrobial activity against <em>E. coli</em> via disk diffusion, alongside phytochemical and ecotoxicological analysis on bean seeds.</p>
+                <div class="project-tags">
+                    <span class="project-tag">Antimicrobial</span>
+                    <span class="project-tag">Essential Oils</span>
+                    <span class="project-tag">Phytochemistry</span>
+                    <span class="project-tag">Ecotoxicology</span>
+                </div>
+                <div class="proj-card-footer">
+                    <span></span>
+                    <i class="fa-solid fa-chevron-right card-arrow" aria-hidden="true"></i>
+                </div>
+            </div>
+
+            <div class="screen-section-divider">
+                <span>Technology Projects</span>
+            </div>
+
+            <a href="projetos/trilha-enem.html" class="proj-card proj-card-link" aria-label="Explore the Trilha ENEM project">
+                <div class="proj-card-meta">
+                    <span class="project-status status-active">Live online</span>
+                    <span class="project-period">2026 – present</span>
+                    <span class="proj-type-badge">Digital project</span>
+                </div>
+                <h3 class="proj-card-title">Trilha ENEM</h3>
+                <p class="proj-card-desc">ENEM exam preparation platform featuring an adaptive study plan, practice questions, mock exams, and mistake-based review.</p>
+                <div class="project-tags">
+                    <span class="project-tag">Next.js</span>
+                    <span class="project-tag">TypeScript</span>
+                    <span class="project-tag">Supabase</span>
+                    <span class="project-tag">PostgreSQL</span>
+                </div>
+                <div class="proj-card-footer">
+                    <span class="proj-card-note">Open demo and class tracking</span>
+                    <i class="fa-solid fa-chevron-right card-arrow" aria-hidden="true"></i>
+                </div>
+            </a>
+
+            <a href="projetos/skylix.html" class="proj-card proj-card-link" aria-label="Explore the Skylix Network project">
+                <div class="proj-card-meta">
+                    <span class="project-status status-active">In development</span>
+                    <span class="project-period">2025 – present</span>
+                    <span class="proj-type-badge">Private project</span>
+                </div>
+                <h3 class="proj-card-title">Skylix Network</h3>
+                <p class="proj-card-desc">Minecraft server network with floating island maps, internal Bed Wars playtests, and custom moderation tools.</p>
+                <div class="project-tags">
+                    <span class="project-tag">Java</span>
+                    <span class="project-tag">Spigot</span>
+                    <span class="project-tag">Maven</span>
+                    <span class="project-tag">Minecraft</span>
+                    <span class="project-tag">Databases</span>
+                </div>
+                <div class="proj-card-footer">
+                    <span class="proj-card-note">Maps and SkylixAnticheat</span>
+                    <i class="fa-solid fa-chevron-right card-arrow" aria-hidden="true"></i>
+                </div>
+            </a>
+
+            <a href="projetos/mais-digital.html" class="proj-card proj-card-link" aria-label="Explore the Mais Digital project">
+                <div class="proj-card-meta">
+                    <span class="project-status status-active">In development</span>
+                    <span class="project-period">2026 – present</span>
+                    <span class="proj-type-badge">Digital project</span>
+                </div>
+                <h3 class="proj-card-title">Mais Digital</h3>
+                <p class="proj-card-desc">WhatsApp customer service and scheduling platform for barbershops and salons, with a dashboard for appointments, chats, and clients.</p>
+                <div class="project-tags">
+                    <span class="project-tag">Next.js</span>
+                    <span class="project-tag">TypeScript</span>
+                    <span class="project-tag">Node.js</span>
+                    <span class="project-tag">Supabase</span>
+                    <span class="project-tag">WhatsApp</span>
+                </div>
+                <div class="proj-card-footer">
+                    <span class="proj-card-note">WhatsApp, scheduling, and human handoff</span>
+                    <i class="fa-solid fa-chevron-right card-arrow" aria-hidden="true"></i>
+                </div>
+            </a>
+
+        </div>
+    </div>
+
+    <!-- ── SCREEN 3: Skills ── -->
+    <div id="screen-skills" class="screen">
+        <div class="screen-inner">
+
+            <header class="links-header">
+                <img class="avatar-sm" src="../assets/img/foto2.png" alt="Arthur Gaspar">
+                <h2>Skills</h2>
+                <p class="subtitle">What I can do</p>
+            </header>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i></div>
+                    <div class="skill-body">
+                        <strong>Scientific Writing</strong>
+                        <span>Papers, meeting minutes, reports, and argumentative essays.</span>
+                        <div class="skill-bar"><div class="skill-bar-fill" style="--pct:90%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-microphone" aria-hidden="true"></i></div>
+                    <div class="skill-body">
+                        <strong>Public Speaking &amp; Talks</strong>
+                        <span>Presentations at seminars and academic events.</span>
+                        <div class="skill-bar"><div class="skill-bar-fill" style="--pct:85%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-microscope" aria-hidden="true"></i></div>
+                    <div class="skill-body">
+                        <strong>Scientific Research</strong>
+                        <span>Methodology, literature review, and PIBIC research.</span>
+                        <div class="skill-bar"><div class="skill-bar-fill" style="--pct:84%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
+                    <div class="skill-body">
+                        <strong>Student Leadership</strong>
+                        <span>Meeting management, secretariat duties, and student advocacy.</span>
+                        <div class="skill-bar"><div class="skill-bar-fill" style="--pct:88%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-leaf" aria-hidden="true"></i></div>
+                    <div class="skill-body">
+                        <strong>Applied Botany</strong>
+                        <span>Species identification and foundational phytochemistry.</span>
+                        <div class="skill-bar"><div class="skill-bar-fill" style="--pct:76%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-earth-americas" aria-hidden="true"></i></div>
+                    <div class="skill-body">
+                        <strong>Geopolitics</strong>
+                        <span>International relations and geopolitical analysis.</span>
+                        <div class="skill-bar"><div class="skill-bar-fill" style="--pct:80%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div>
+                    <div class="skill-body">
+                        <strong>Programming</strong>
+                        <span>Python, Java, JavaScript — automations and web projects.</span>
+                        <div class="skill-bar"><div class="skill-bar-fill" style="--pct:30%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-volleyball" aria-hidden="true"></i></div>
+                    <div class="skill-body">
+                        <strong>Volleyball</strong>
+                        <span>Regular player — libero and setter.</span>
+                        <div class="skill-bar"><div class="skill-bar-fill" style="--pct:60%"></div></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Languages -->
+            <div class="screen-section-divider">
+                <span>Languages</span>
+            </div>
+
+            <div class="skills-langs">
+                <div class="skills-langs-col">
+                    <p class="lang-group-label">Technologies</p>
+                    <div class="tech-chips">
+                        <span class="tech-chip">Python <span class="tech-anno">basic</span></span>
+                        <span class="tech-chip">Java <span class="tech-anno">basic</span></span>
+                        <span class="tech-chip">JavaScript <span class="tech-anno">basic</span></span>
+                        <span class="tech-chip">HTML · CSS <span class="tech-anno">basic</span></span>
+                    </div>
+                </div>
+                <div class="skills-langs-col">
+                    <p class="lang-group-label">Spoken Languages</p>
+                    <div class="langs-spoken">
+                        <div class="lang-spoken-item">
+                            <span class="lang-flag" aria-hidden="true">🇧🇷</span>
+                            <div class="lang-spoken-text">
+                                <strong>Portuguese</strong>
+                                <span>Brazil · Native speaker</span>
+                            </div>
+                            <span class="lang-level level-native">Native</span>
+                        </div>
+                        <div class="lang-spoken-item">
+                            <span class="lang-flag" aria-hidden="true">🇺🇸</span>
+                            <div class="lang-spoken-text">
+                                <strong>English</strong>
+                                <span>Advanced 1 · Curso de Inglês Acessível</span>
+                            </div>
+                            <span class="lang-level level-advanced">Advanced</span>
+                        </div>
+                        <div class="lang-spoken-item">
+                            <span class="lang-flag" aria-hidden="true">ES</span>
+                            <div class="lang-spoken-text">
+                                <strong>Spanish</strong>
+                                <span>Colégio Militar Tiradentes II</span>
+                            </div>
+                            <span class="lang-level level-basic">Basic</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ── SCREEN 4: History & Links ── -->
+    <div id="screen-links" class="screen">
+        <div class="screen-inner">
+
+            <header class="links-header">
+                <img class="avatar-sm" src="../assets/img/foto2.png" alt="Arthur Gaspar">
+                <h2>Profile &amp; History</h2>
+                <p class="subtitle">Social links and academic participation</p>
+            </header>
+
+            <div class="hist-cols">
+
+                <!-- ── Column 1: Social Links ──────────────────────── -->
+                <div class="hist-col">
+                    <p class="hist-col-label">Social Links</p>
+                    <nav id="links" aria-label="Social media and profiles">
+
+                        <a class="link" href="https://github.com/gaspararthur" target="_blank" rel="noopener noreferrer" aria-label="Arthur Gaspar's GitHub">
+                            <div class="link-icon" style="background-color:#333;">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                            </div>
+                            <span class="link-name">GitHub</span>
+                        </a>
+
+                        <a class="link" href="https://www.linkedin.com/in/arthur-santana-gaspar-lima-293b7a251/" target="_blank" rel="noopener noreferrer" aria-label="Arthur Gaspar's LinkedIn">
+                            <div class="link-icon" style="background-color:#0077B5;">
+                                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                            </div>
+                            <span class="link-name">LinkedIn</span>
+                        </a>
+
+                        <a class="link" href="https://x.com/ogaspar__" target="_blank" rel="noopener noreferrer" aria-label="Arthur Gaspar's X (Twitter)">
+                            <div class="link-icon" style="background-color:#1a1a1a;">
+                                <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                            </div>
+                            <span class="link-name">X (Twitter)</span>
+                        </a>
+
+                        <a class="link" href="https://www.instagram.com/gaspar.arthur_/" target="_blank" rel="noopener noreferrer" aria-label="Arthur Gaspar's Instagram">
+                            <div class="link-icon" style="background-color:#E4405F;">
+                                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                            </div>
+                            <span class="link-name">Instagram</span>
+                        </a>
+
+                        <a class="link" href="http://lattes.cnpq.br/1517261797918288" target="_blank" rel="noopener noreferrer" aria-label="Arthur Gaspar's Lattes CV">
+                            <div class="link-icon" style="background-color:#009aa6;">
+                                <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                            </div>
+                            <span class="link-name">Lattes CV</span>
+                        </a>
+
+                    </nav>
+
+                    <div class="hist-resumo" aria-label="History summary">
+                        <div class="resumo-stat">
+                            <span class="resumo-num">9</span>
+                            <span class="resumo-label">Milestones</span>
+                        </div>
+                        <div class="resumo-stat">
+                            <span class="resumo-num">9</span>
+                            <span class="resumo-label">Events</span>
+                        </div>
+                        <div class="resumo-stat">
+                            <span class="resumo-num">2</span>
+                            <span class="resumo-label">Awards</span>
+                        </div>
+                    </div>
+
+                    <div class="hist-note">
+                        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                        <span>IFMA · Imperatriz Campus · since 2024</span>
+                    </div>
+                </div>
+
+                <!-- ── Column 2: Journey (interactive) ─────────────── -->
+                <div class="hist-col">
+                    <p class="hist-col-label">Journey</p>
+                    <ol class="traj" id="traj">
+
+                        <li class="traj-item traj-featured" style="--i:0">
+                            <button class="traj-head" type="button" aria-expanded="false">
+                                <span class="traj-node" aria-hidden="true"></span>
+                                <span class="traj-meta">
+                                    <span class="traj-date">2026</span>
+                                    <span class="traj-title"><i class="fa-solid fa-graduation-cap traj-cap" aria-hidden="true"></i> Admitted via Entrance Exam · EXATO</span>
+                                </span>
+                                <i class="fa-solid fa-chevron-down traj-chevron" aria-hidden="true"></i>
+                            </button>
+                            <div class="traj-panel">
+                                <div class="traj-panel-inner">
+                                    <p class="traj-desc">Admitted through the EXATO entrance exam into four undergraduate programs:</p>
+                                    <div class="traj-courses">
+                                        <span class="traj-course">Computer Science</span>
+                                        <span class="traj-course">Economics</span>
+                                        <span class="traj-course">Software Engineering</span>
+                                        <span class="traj-course">Electrical Engineering</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="traj-item" style="--i:1">
+                            <button class="traj-head" type="button" aria-expanded="false">
+                                <span class="traj-node" aria-hidden="true"></span>
+                                <span class="traj-meta">
+                                    <span class="traj-date">2026</span>
+                                    <span class="traj-title">Student Researcher · PIBIC/CNPq</span>
+                                </span>
+                                <i class="fa-solid fa-chevron-down traj-chevron" aria-hidden="true"></i>
+                            </button>
+                            <div class="traj-panel">
+                                <div class="traj-panel-inner">
+                                    <p class="traj-desc">Evaluation of Antimicrobial Activity of Essential Oils from "Poisonous" Plants — Prof. MSc. Alielson Botelho Correa.</p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="traj-item" style="--i:1">
+                            <button class="traj-head" type="button" aria-expanded="false">
+                                <span class="traj-node" aria-hidden="true"></span>
+                                <span class="traj-meta">
+                                    <span class="traj-date">May 2026</span>
+                                    <span class="traj-title"><i class="fa-solid fa-medal traj-medal bronze" aria-hidden="true"></i> 3rd Place · Brazilian Geopolitics Olympiad</span>
+                                </span>
+                                <i class="fa-solid fa-chevron-down traj-chevron" aria-hidden="true"></i>
+                            </button>
+                            <div class="traj-panel">
+                                <div class="traj-panel-inner">
+                                    <p class="traj-desc">Third place in the 2026 Brazilian Geopolitics Olympiad.</p>
+                                    <button class="tl-cert-btn card-clickable" data-modal="terceiro" aria-label="View OBG certificate">
+                                        <img src="../assets/img/certificado-obgp.jpg" alt="3rd Place Certificate OBG 2026" loading="lazy">
+                                        <span>View certificate</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="traj-item" style="--i:2">
+                            <button class="traj-head" type="button" aria-expanded="false">
+                                <span class="traj-node" aria-hidden="true"></span>
+                                <span class="traj-meta">
+                                    <span class="traj-date">Apr 2026</span>
+                                    <span class="traj-title">46th UBES Congress (CONUBES)</span>
+                                </span>
+                                <i class="fa-solid fa-chevron-down traj-chevron" aria-hidden="true"></i>
+                            </button>
+                            <div class="traj-panel">
+                                <div class="traj-panel-inner">
+                                    <p class="traj-desc">Representing Grêmio Paulo Freire in São Bernardo do Campo – SP. Theme: Democracy and sovereignty.</p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="traj-item" style="--i:3">
+                            <button class="traj-head" type="button" aria-expanded="false">
+                                <span class="traj-node" aria-hidden="true"></span>
+                                <span class="traj-meta">
+                                    <span class="traj-date">Jan 2026</span>
+                                    <span class="traj-title">Secretary-General · Grêmio Estudantil Paulo Freire</span>
+                                </span>
+                                <i class="fa-solid fa-chevron-down traj-chevron" aria-hidden="true"></i>
+                            </button>
+                            <div class="traj-panel">
+                                <div class="traj-panel-inner">
+                                    <p class="traj-desc">Management, secretariat, meeting minutes, and coordination with campus administration.</p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="traj-item" style="--i:4">
+                            <button class="traj-head" type="button" aria-expanded="false">
+                                <span class="traj-node" aria-hidden="true"></span>
+                                <span class="traj-meta">
+                                    <span class="traj-date">Nov 2025</span>
+                                    <span class="traj-title"><i class="fa-solid fa-medal traj-medal gold" aria-hidden="true"></i> 1st Place · Scientific Initiation Seminar · "Other" category</span>
+                                </span>
+                                <i class="fa-solid fa-chevron-down traj-chevron" aria-hidden="true"></i>
+                            </button>
+                            <div class="traj-panel">
+                                <div class="traj-panel-inner">
+                                    <p class="traj-desc">Botanical Survey of Toxic Plants at IFMA — Imperatriz Campus.</p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="traj-item" style="--i:5">
+                            <button class="traj-head" type="button" aria-expanded="false">
+                                <span class="traj-node" aria-hidden="true"></span>
+                                <span class="traj-meta">
+                                    <span class="traj-date">Nov 2025</span>
+                                    <span class="traj-title">Universo IF</span>
+                                </span>
+                                <i class="fa-solid fa-chevron-down traj-chevron" aria-hidden="true"></i>
+                            </button>
+                            <div class="traj-panel">
+                                <div class="traj-panel-inner">
+                                    <p class="traj-desc">Presentation of the Botanical Survey of Toxic Plants.</p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="traj-item" style="--i:6">
+                            <button class="traj-head" type="button" aria-expanded="false">
+                                <span class="traj-node" aria-hidden="true"></span>
+                                <span class="traj-meta">
+                                    <span class="traj-date">2024–2025</span>
+                                    <span class="traj-title">Student Researcher · PIBIC/CNPq</span>
+                                </span>
+                                <i class="fa-solid fa-chevron-down traj-chevron" aria-hidden="true"></i>
+                            </button>
+                            <div class="traj-panel">
+                                <div class="traj-panel-inner">
+                                    <p class="traj-desc">Botanical Survey of Toxic Plants — Advisor: Prof. Dr. Patrícia Gobira.</p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="traj-item" style="--i:7">
+                            <button class="traj-head" type="button" aria-expanded="false">
+                                <span class="traj-node" aria-hidden="true"></span>
+                                <span class="traj-meta">
+                                    <span class="traj-date">2024</span>
+                                    <span class="traj-title">Enrolled at IFMA</span>
+                                </span>
+                                <i class="fa-solid fa-chevron-down traj-chevron" aria-hidden="true"></i>
+                            </button>
+                            <div class="traj-panel">
+                                <div class="traj-panel-inner">
+                                    <p class="traj-desc">Chemistry Technician Integrated with High School · Imperatriz Campus – MA.</p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="traj-item" style="--i:7">
+                            <button class="traj-head" type="button" aria-expanded="false">
+                                <span class="traj-node" aria-hidden="true"></span>
+                                <span class="traj-meta">
+                                    <span class="traj-date">2021</span>
+                                    <span class="traj-title">Enrolled at Colégio Militar Tiradentes II</span>
+                                </span>
+                                <i class="fa-solid fa-chevron-down traj-chevron" aria-hidden="true"></i>
+                            </button>
+                            <div class="traj-panel">
+                                <div class="traj-panel-inner">
+                                    <p class="traj-desc">Student at CMT 2 · Member of the Gonçalves Dias platoon · Imperatriz – MA.</p>
+                                </div>
+                            </div>
+                        </li>
+
+                    </ol>
+                </div>
+
+                <!-- ── Column 3: Academic Participation (filterable) ── -->
+                <div class="hist-col hist-col-parts">
+                    <p class="hist-col-label">Academic Participation</p>
+
+                    <div class="parts-filters" id="parts-filters" role="tablist" aria-label="Filter participation">
+                        <button class="parts-filter active" type="button" data-filter="all" aria-selected="true">All <span class="pf-count">9</span></button>
+                        <button class="parts-filter" type="button" data-filter="congresso" aria-selected="false">Congresses <span class="pf-count">2</span></button>
+                        <button class="parts-filter" type="button" data-filter="seminario" aria-selected="false">Seminars <span class="pf-count">5</span></button>
+                        <button class="parts-filter" type="button" data-filter="oficina" aria-selected="false">Workshops <span class="pf-count">2</span></button>
+                    </div>
+
+                    <div class="parts-list" id="parts-list">
+
+                        <article class="part-card" data-type="congresso">
+                            <div class="part-top">
+                                <span class="part-badge congresso">Congress</span>
+                                <span class="part-year">2026</span>
+                            </div>
+                            <p class="part-name">Congress of the Brazilian Union of High School Students (UBES)</p>
+                        </article>
+
+                        <article class="part-card" data-type="seminario">
+                            <div class="part-top">
+                                <span class="part-badge seminario">Seminar</span>
+                                <span class="part-prize"><i class="fa-solid fa-medal" aria-hidden="true"></i> 1st Place</span>
+                                <span class="part-year">2025</span>
+                            </div>
+                            <p class="part-name">Scientific Initiation Seminar — Botanical Survey of Toxic Plants at IFMA</p>
+                        </article>
+
+                        <article class="part-card" data-type="congresso">
+                            <div class="part-top">
+                                <span class="part-badge congresso">Congress</span>
+                                <span class="part-year">2025</span>
+                            </div>
+                            <p class="part-name">Universo IF — Botanical Survey of Toxic Plants at IFMA</p>
+                        </article>
+
+                        <article class="part-card" data-type="seminario">
+                            <div class="part-top">
+                                <span class="part-badge seminario">Seminar</span>
+                                <span class="part-year">2025</span>
+                            </div>
+                            <p class="part-name">Interdisciplinary Week of Environment and Chemistry</p>
+                        </article>
+
+                        <article class="part-card" data-type="seminario">
+                            <div class="part-top">
+                                <span class="part-badge seminario">Seminar</span>
+                                <span class="part-year">2025</span>
+                            </div>
+                            <p class="part-name">Pedagogical Political Project (PPP) Development — IFMA Imperatriz</p>
+                        </article>
+
+                        <article class="part-card" data-type="oficina">
+                            <div class="part-top">
+                                <span class="part-badge oficina">Workshop</span>
+                                <span class="part-year">2024</span>
+                            </div>
+                            <p class="part-name">Scientific Initiation Seminar: Mathematical Problem-Solving Techniques</p>
+                        </article>
+
+                        <article class="part-card" data-type="oficina">
+                            <div class="part-top">
+                                <span class="part-badge oficina">Workshop</span>
+                                <span class="part-year">2024</span>
+                            </div>
+                            <p class="part-name">Scientific Initiation Seminar: Building Your Own Personal Assistant with Gemini</p>
+                        </article>
+
+                        <article class="part-card" data-type="seminario">
+                            <div class="part-top">
+                                <span class="part-badge seminario">Seminar</span>
+                                <span class="part-year">2024</span>
+                            </div>
+                            <p class="part-name">Scientific Initiation Seminar</p>
+                        </article>
+
+                        <article class="part-card" data-type="seminario">
+                            <div class="part-top">
+                                <span class="part-badge seminario">Seminar</span>
+                                <span class="part-year">2024</span>
+                            </div>
+                            <p class="part-name">Interdisciplinary Week of Environment and Chemistry 2024</p>
+                        </article>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ── MODAL OVERLAY ── -->
+    <div id="modal-overlay" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-sheet">
+            <div class="modal-handle" aria-hidden="true"></div>
+            <button class="modal-close" id="modal-close-btn" aria-label="Close">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <div class="modal-body">
+
+                <!-- RESEARCH -->
+                <div id="modal-pesquisa" class="modal-content" hidden>
+                    <h2 class="modal-title">Research Projects</h2>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-status status-done">Completed</span>
+                            <span class="project-period">2024 – 2025</span>
+                        </div>
+                        <h3 class="project-name">Botanical Survey of Toxic Plants at IFMA</h3>
+                        <p class="project-desc">Identification and cataloging of plant species with toxic potential at IFMA — Imperatriz Campus, including essential oil and bioactive compound analysis.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Botany</span>
+                            <span class="project-tag">Phytochemistry</span>
+                            <span class="project-tag">Toxic plants</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="project-advisor">Advisor: Prof. Dr. Patrícia Suelene Silva Costa Gobira</span>
+                            <span class="project-type">PIBIC · CNPq</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-status status-active">Ongoing</span>
+                            <span class="project-period">2026 – present</span>
+                        </div>
+                        <h3 class="project-name">Evaluation of Antimicrobial Activity of Essential Oils from So-Called "Poisonous" Plants at Imperatriz Campus</h3>
+                        <p class="project-desc">Growing microbial resistance to conventional drugs drives the search for natural therapeutic alternatives. This project evaluates the antimicrobial activity of essential oils extracted from plant species at IFMA — Imperatriz, correlating their phytochemical composition with ecotoxicological effects on bioindicator organisms. Extraction is performed by hydrodistillation, characterization via qualitative assays and chromatography, and antimicrobial activity is tested against <em>Escherichia coli</em> using the disk diffusion method. Ecotoxicological assays with bean seeds analyze germination and root development.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Antimicrobial</span>
+                            <span class="project-tag">Essential Oils</span>
+                            <span class="project-tag">Phytochemistry</span>
+                            <span class="project-tag">Ecotoxicology</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="project-advisor">Advisor: Prof. MSc. Alielson Correa Botelho</span>
+                            <span class="project-type">PIBIC · CNPq</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STUDENT COUNCIL -->
+                <div id="modal-gremio" class="modal-content" hidden>
+                    <h2 class="modal-title">Grêmio Estudantil Paulo Freire</h2>
+                    <p class="modal-subtitle">Student Council · IFMA Imperatriz Campus</p>
+
+                    <div class="timeline">
+
+                        <div class="tl-item">
+                            <div class="tl-dot tl-dot-active"></div>
+                            <div class="tl-content">
+                                <span class="tl-date">Jan 2026</span>
+                                <strong class="tl-title">Elected Secretary-General</strong>
+                                <p class="tl-desc">Took office as Secretary-General following a democratic election within the student council.</p>
+                            </div>
+                        </div>
+
+                        <div class="tl-item">
+                            <div class="tl-dot tl-dot-active"></div>
+                            <div class="tl-content">
+                                <span class="tl-date">Apr 2026 · São Bernardo do Campo – SP</span>
+                                <strong class="tl-title">46th UBES Congress — CONUBES</strong>
+                                <p class="tl-desc">Participated in the 46th Congress of the Brazilian Union of High School Students, representing Grêmio Paulo Freire. Theme: <em>Democracy and sovereignty: a Brazil as big as our rebellion.</em></p>
+                                <div class="tl-gallery">
+                                    <a class="tl-photo" href="../assets/img/conubes-1.jpg" target="_blank" rel="noopener" aria-label="Group at CONUBES entrance with GEPF flag">
+                                        <img src="../assets/img/conubes-1.jpg" alt="Group at CONUBES entrance with Grêmio Paulo Freire flag" loading="lazy">
+                                    </a>
+                                    <a class="tl-photo" href="../assets/img/conubes-2.jpg" target="_blank" rel="noopener" aria-label="March with flags at CONUBES">
+                                        <img src="../assets/img/conubes-2.jpg" alt="March with Brazil and UBES flags" loading="lazy">
+                                    </a>
+                                    <a class="tl-photo" href="../assets/img/conubes-3.jpg" target="_blank" rel="noopener" aria-label="Group in front of the bus heading to CONUBES">
+                                        <img src="../assets/img/conubes-3.jpg" alt="Group in front of the bus on the way to CONUBES" loading="lazy">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tl-item">
+                            <div class="tl-dot tl-dot-active"></div>
+                            <div class="tl-content">
+                                <span class="tl-date">ongoing</span>
+                                <strong class="tl-title">Management &amp; Secretariat</strong>
+                                <p class="tl-desc">Drafting meeting minutes, organizing assemblies, official communications, and liaising with campus leadership.</p>
+                            </div>
+                        </div>
+
+                        <div class="tl-item tl-future">
+                            <div class="tl-dot"></div>
+                            <div class="tl-content">
+                                <span class="tl-date">2026</span>
+                                <strong class="tl-title">Upcoming initiatives</strong>
+                                <p class="tl-desc">New student initiatives, events, and projects currently being developed by the council.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- 1ST PLACE -->
+                <div id="modal-primeiro" class="modal-content" hidden>
+                    <h2 class="modal-title">Scientific Initiation Seminar · IFMA 2025</h2>
+                    <p class="modal-subtitle">1st Place · "Other" Category · Botanical Survey of Toxic Plants</p>
+
+                    <div class="gallery-grid">
+                        <div class="gallery-slot">
+                            <i class="fa-solid fa-image" aria-hidden="true"></i>
+                            <span>Presentation</span>
+                        </div>
+                        <div class="gallery-slot">
+                            <i class="fa-solid fa-image" aria-hidden="true"></i>
+                            <span>With the committee</span>
+                        </div>
+                        <div class="gallery-slot">
+                            <i class="fa-solid fa-image" aria-hidden="true"></i>
+                            <span>Project poster</span>
+                        </div>
+                        <div class="gallery-slot">
+                            <i class="fa-solid fa-image" aria-hidden="true"></i>
+                            <span>Award ceremony</span>
+                        </div>
+                    </div>
+
+                    <p class="gallery-note">
+                        <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                        Event photos will be added soon.
+                    </p>
+                </div>
+
+                <!-- 3RD PLACE -->
+                <div id="modal-terceiro" class="modal-content" hidden>
+                    <h2 class="modal-title">Brazilian Geopolitics Olympiad</h2>
+                    <p class="modal-subtitle">3rd Place · 2026</p>
+
+                    <div class="cert-grid">
+                        <div class="cert-card">
+                            <div class="cert-header">
+                                <span class="cert-medal" aria-hidden="true"><i class="fa-solid fa-medal" aria-hidden="true"></i></span>
+                                <div class="cert-header-text">
+                                    <strong>3rd Place</strong>
+                                    <span>Brazilian Geopolitics Olympiad</span>
+                                </div>
+                            </div>
+                            <div class="cert-body">
+                                <p class="cert-name">Arthur Santana Gaspar Lima</p>
+                                <p class="cert-year">2026</p>
+                            </div>
+                            <a class="gallery-slot gallery-slot-img" href="../assets/img/certificado-obgp.jpg" target="_blank" rel="noopener" title="View full-size certificate">
+                                <img src="../assets/img/certificado-obgp.jpg" alt="3rd Place Certificate Brazilian Geopolitics Olympiad 2026" loading="lazy">
+                                <span class="gallery-caption">Certificate · click to enlarge</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 1 -->
+                <div id="modal-proj1" class="modal-content" hidden>
+                    <div class="proj-modal-top">
+                        <div class="proj-card-meta">
+                            <span class="project-status status-done">Completed</span>
+                            <span class="project-period">2024 – 2025</span>
+                            <span class="proj-type-badge">PIBIC · CNPq</span>
+                        </div>
+                        <h2 class="modal-title">Botanical Survey of Toxic Plants at IFMA</h2>
+                        <p class="modal-subtitle">Imperatriz Campus · Advisor: Prof. Dr. Patrícia Suelene Silva Costa Gobira</p>
+                    </div>
+                    <div class="proj-award-banner"><i class="fa-solid fa-medal" aria-hidden="true"></i> 1st Place · Scientific Initiation Seminar · IFMA 2025 · "Other" Category</div>
+                    <div class="proj-modal-section">
+                        <p class="proj-modal-label">About the project</p>
+                        <p class="project-desc">Ethnobotanical and biochemical survey of plant species with toxic potential at IFMA — Imperatriz Campus. Samples were collected, taxonomically identified, and subjected to phytochemical screening to detect secondary metabolites and analyze essential oils.</p>
+                    </div>
+                    <div class="proj-modal-section">
+                        <p class="proj-modal-label">Methodology</p>
+                        <ul class="proj-steps">
+                            <li>Collection and herborization of campus species</li>
+                            <li>Taxonomic identification through literature comparison</li>
+                            <li>Essential oil extraction by hydrodistillation</li>
+                            <li>Phytochemical screening (alkaloids, flavonoids, tannins…)</li>
+                            <li>Cataloging with photographic records</li>
+                        </ul>
+                    </div>
+                    <div class="project-tags" style="margin-bottom:12px">
+                        <span class="project-tag">Botany</span>
+                        <span class="project-tag">Phytochemistry</span>
+                        <span class="project-tag">Toxic plants</span>
+                        <span class="project-tag">PIBIC</span>
+                    </div>
+                    <div class="gallery-grid" style="grid-template-columns:repeat(3,1fr)">
+                        <a class="gallery-slot gallery-slot-img" href="../assets/img/foto-equipe-pibic.jpg" target="_blank" rel="noopener" title="Project team">
+                            <img src="../assets/img/foto-equipe-pibic.jpg" alt="PIBIC project team — Arthur, volunteers, collaborators, and Prof. Dr. Patrícia Gobira" loading="lazy">
+                            <span class="gallery-caption">Team</span>
+                        </a>
+                        <a class="gallery-slot gallery-slot-img" href="../assets/img/foto-caladium-estufa.jpg" target="_blank" rel="noopener" title="Caladium bicolor · oven preparation">
+                            <img src="../assets/img/foto-caladium-estufa.jpg" alt="Caladium bicolor being prepared for the drying oven" loading="lazy">
+                            <span class="gallery-caption">Lab · Caladium</span>
+                        </a>
+                        <a class="gallery-slot gallery-slot-img" href="../assets/img/foto-apresentacao-universo-if.jpg" target="_blank" rel="noopener" title="Presentation at Universo IF">
+                            <img src="../assets/img/foto-apresentacao-universo-if.jpg" alt="Arthur presenting the Botanical Survey at Universo IF 2025" loading="lazy">
+                            <span class="gallery-caption">Universo IF</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- PROJECT 2 -->
+                <div id="modal-proj2" class="modal-content" hidden>
+                    <div class="proj-modal-top">
+                        <div class="proj-card-meta">
+                            <span class="project-status status-active">Ongoing</span>
+                            <span class="project-period">2026 – present</span>
+                            <span class="proj-type-badge">PIBIC · CNPq</span>
+                        </div>
+                        <h2 class="modal-title">Antimicrobial Activity of Essential Oils from "Poisonous" Plants</h2>
+                        <p class="modal-subtitle">Imperatriz Campus · Advisor: Prof. MSc. Alielson Correa Botelho</p>
+                    </div>
+                    <div class="proj-modal-section">
+                        <p class="proj-modal-label">About the project</p>
+                        <p class="project-desc">Growing microbial resistance to conventional drugs drives the search for natural alternatives. This project evaluates the antimicrobial activity of essential oils extracted from so-called "poisonous" campus species, correlating phytochemical composition with ecotoxicological effects on bioindicator organisms.</p>
+                    </div>
+                    <div class="proj-modal-section">
+                        <p class="proj-modal-label">Methodology</p>
+                        <ul class="proj-steps">
+                            <li>Essential oil extraction by hydrodistillation</li>
+                            <li>Phytochemical characterization via qualitative assays and chromatography</li>
+                            <li>Antimicrobial evaluation against <em>E. coli</em> — disk diffusion</li>
+                            <li>Ecotoxicological assays with bean seeds</li>
+                            <li>Germination and root development analysis</li>
+                        </ul>
+                    </div>
+                    <div class="project-tags" style="margin-bottom:12px">
+                        <span class="project-tag">Antimicrobial</span>
+                        <span class="project-tag">Essential Oils</span>
+                        <span class="project-tag">Phytochemistry</span>
+                        <span class="project-tag">Ecotoxicology</span>
+                    </div>
+                    <div class="gallery-grid" style="grid-template-columns:repeat(3,1fr)">
+                        <div class="gallery-slot"><i class="fa-solid fa-image"></i><span>Coming soon</span></div>
+                        <div class="gallery-slot"><i class="fa-solid fa-image"></i><span>Coming soon</span></div>
+                        <div class="gallery-slot"><i class="fa-solid fa-image"></i><span>Coming soon</span></div>
+                    </div>
+                </div>
+
+                <!-- STATS (easter egg — click on profile photo) -->
+                <div id="modal-stats" class="modal-content" hidden>
+                    <h2 class="modal-title">Stats</h2>
+                    <p class="modal-subtitle">A few numbers about me</p>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="999">0</span>
+                            <span class="stat-icon" aria-hidden="true"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i></span>
+                            <span class="stat-label">cups of coffee</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="2">0</span>
+                            <span class="stat-icon" aria-hidden="true"><i class="fa-solid fa-microscope" aria-hidden="true"></i></span>
+                            <span class="stat-label">research projects</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="9">0</span>
+                            <span class="stat-icon" aria-hidden="true"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i></span>
+                            <span class="stat-label">event participations</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="3">0</span>
+                            <span class="stat-icon" aria-hidden="true"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>
+                            <span class="stat-label">programming languages</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="3">0</span>
+                            <span class="stat-icon" aria-hidden="true"><i class="fa-solid fa-bone" aria-hidden="true"></i></span>
+                            <span class="stat-label">broken bones</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="900">0</span>
+                            <span class="stat-icon" aria-hidden="true"><i class="fa-solid fa-flask" aria-hidden="true"></i></span>
+                            <span class="stat-label">lab hours</span>
+                        </div>
+                    </div>
+                    <p class="stats-hint">
+                        <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                        You found this by clicking the photo — sharp eye.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Background animation toggle -->
+    <button id="anim-toggle" aria-label="Pause background animation" title="Pause animation">
+        <i class="fa-solid fa-pause" aria-hidden="true"></i>
+    </button>
+
+    <!-- Interactive terminal -->
+    <button id="terminal-btn" class="terminal-btn" aria-label="Open terminal" title="Interactive terminal">
+        <i class="fa-solid fa-terminal"></i>
+    </button>
+    <div id="terminal-modal" class="terminal-modal" aria-hidden="true">
+        <div class="terminal-header">
+            <div class="terminal-dots"><span class="td-red"></span><span class="td-yellow"></span><span class="td-green"></span></div>
+            <span class="terminal-title">arthur@gaspar: ~</span>
+            <button id="terminal-close" aria-label="Close">✕</button>
+        </div>
+        <div class="terminal-output" id="terminal-output"></div>
+        <div class="terminal-input-row">
+            <span class="t-prompt">arthur@gaspar:~$</span>
+            <input id="terminal-input" type="text" class="terminal-input" autocomplete="off" spellcheck="false" aria-label="Command">
+        </div>
+    </div>
+
+    <!-- Back to top -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- Loading screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-logo">A</div>
+    </div>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

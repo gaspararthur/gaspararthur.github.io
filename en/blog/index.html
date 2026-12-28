@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog · Arthur Gaspar</title>
+    <meta name="description" content="Articles and reflections by Arthur Gaspar on chemistry, programming, science, and more.">
+    <link rel="alternate" hreflang="pt-BR" href="../../blog/index.html">
+    <link rel="alternate" hreflang="en" href="index.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23009aa6'/><text y='.9em' font-size='70' x='50%' text-anchor='middle' font-family='sans-serif' fill='white'>A</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../blog/blog.css">
+</head>
+<body>
+
+    <nav class="b-nav">
+        <a class="b-nav-brand" href="../index.html">Arthur Gaspar</a>
+        <div class="b-nav-links">
+            <a href="../index.html">← Home</a>
+            <a href="../../blog/index.html" aria-label="Mudar para Português">PT</a>
+        </div>
+    </nav>
+
+    <main class="b-main">
+
+        <header style="margin-bottom: 3rem;">
+            <span class="b-eyebrow">BLOG</span>
+            <h1 class="b-title">Articles</h1>
+            <p class="b-desc">Chemistry, programming, science, and whatever else catches my interest.</p>
+        </header>
+
+        <div class="b-grid" id="post-list"></div>
+        <p class="b-empty" id="empty-msg" hidden>No articles here yet.</p>
+
+    </main>
+
+    <!-- posts.js defines the POSTS variable — works with file:// and http:// -->
+    <script src="posts.js"></script>
+    <script>
+        const grid  = document.getElementById('post-list');
+        const empty = document.getElementById('empty-msg');
+
+        if (!POSTS || !POSTS.length) {
+            empty.hidden = false;
+        } else {
+            POSTS.forEach(p => {
+                const a = document.createElement('a');
+                a.className = 'b-card';
+                a.href = 'posts/' + p.slug + '.html';
+                a.innerHTML =
+                    '<p class="b-card-title">' + p.title + '</p>' +
+                    '<p class="b-card-desc">'  + p.desc  + '</p>' +
+                    '<span class="b-date">'    + p.date  + '</span>';
+                grid.appendChild(a);
+            });
+        }
+    </script>
+
+</body>
+</html>

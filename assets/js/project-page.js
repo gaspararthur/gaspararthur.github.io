@@ -184,8 +184,13 @@
 
   function updateButton() {
     if (!animButton) return;
-    const label = running ? 'Pausar animação de fundo' : 'Retomar animação de fundo';
-    const title = running ? 'Pausar animação' : 'Retomar animação';
+    const isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
+    const label = isEn
+      ? (running ? 'Pause background animation' : 'Resume background animation')
+      : (running ? 'Pausar animação de fundo' : 'Retomar animação de fundo');
+    const title = isEn
+      ? (running ? 'Pause animation' : 'Resume animation')
+      : (running ? 'Pausar animação' : 'Retomar animação');
     animButton.setAttribute('aria-label', label);
     animButton.setAttribute('title', title);
     if (animIcon) animIcon.className = running ? 'fa-solid fa-pause' : 'fa-solid fa-play';

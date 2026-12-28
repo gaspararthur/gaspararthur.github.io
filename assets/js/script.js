@@ -18,6 +18,146 @@ const COUNTER_KEY       = 'visitas';
 // ════════════════════════════════════════════════════════════
 
 (function () {
+  const isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
+  const i18n = isEn ? {
+    skills: 'Skills',
+    viewSkills: 'View skills',
+    projects: 'Projects',
+    viewProjects: 'View projects',
+    history: 'History',
+    viewHistory: 'View history',
+    back: 'Back',
+    backToProfile: 'Back to profile',
+    pauseAnimAria: 'Pause background animation',
+    pauseAnimTitle: 'Pause animation',
+    resumeAnimAria: 'Resume background animation',
+    resumeAnimTitle: 'Resume animation',
+    locale: 'en-US',
+    listeningNow: 'Gaspar is listening now',
+    lastPlayed: 'Gaspar last listened to',
+    termWelcome: [
+      '<span class="t-green">Arthur Gaspar — Terminal v1.0</span>',
+      '<span class="t-dim">Type <span class="t-cyan">help</span> to see available commands.</span>',
+      '<span class="t-dim">──────────────────────────────</span>',
+    ],
+    termNotFound: cmd => `<span class="t-red">Command not found: ${cmd}</span>  Type <span class="t-cyan">help</span>.`,
+    termHelp: [
+      '<span class="t-cyan">Available commands:</span>',
+      '  <span class="t-yellow">about</span>      → About me',
+      '  <span class="t-yellow">projects</span>   → Research projects',
+      '  <span class="t-yellow">skills</span>     → Skills',
+      '  <span class="t-yellow">contact</span>    → Contact &amp; social links',
+      '  <span class="t-yellow">github</span>     → Open GitHub',
+      '  <span class="t-yellow">lattes</span>     → Open Lattes CV',
+      '  <span class="t-yellow">clear</span>      → Clear terminal',
+      '  <span class="t-yellow">exit</span>       → Close terminal',
+    ],
+    termAbout: [
+      '<span class="t-green">Arthur Santana Gaspar Lima</span>',
+      'Chemistry Technician Student · IFMA — Imperatriz Campus',
+      'Secretary-General of Grêmio Paulo Freire · PIBIC/CNPq Researcher',
+      'Interests: Phytochemistry · Botany · Programming · Geopolitics',
+    ],
+    termProjects: [
+      '<span class="t-cyan">Research Projects:</span>',
+      '  <span class="t-white">[1]</span> Botanical Survey of Toxic Plants · 2024–2025  <span class="t-yellow">✓ 1st Place SEMIC</span>',
+      '  <span class="t-white">[2]</span> Antimicrobial Activity of Essential Oils · 2026–   <span class="t-green">● Ongoing</span>',
+    ],
+    termSkills: [
+      '<span class="t-cyan">Skills:</span>',
+      '  Scientific writing  <span class="t-green">██████████</span> 90%',
+      '  Leadership          <span class="t-green">█████████░</span> 88%',
+      '  Research            <span class="t-green">████████░░</span> 84%',
+      '  Geopolitics         <span class="t-green">████████░░</span> 80%',
+      '  Python/JS           <span class="t-yellow">██░░░░░░░░</span> 30%',
+    ],
+    termContact: [
+      '<span class="t-cyan">Contact:</span>',
+      '  GitHub    → github.com/gaspararthur',
+      '  LinkedIn  → linkedin.com/in/arthur-santana-gaspar-lima-293b7a251',
+      '  Instagram → @gaspar.arthur_',
+      '  X         → @ogaspar__',
+      '  E-mail    → gaspar.arthur@acad.ifma.edu.br',
+    ],
+    termGithub: '<span class="t-green">Opening GitHub...</span>',
+    termLattes: '<span class="t-green">Opening Lattes CV...</span>',
+    termClear: '<span class="t-red">Terminal cleared. Type "help" to see available commands.</span>',
+    termC6h6Title: '<span class="t-cyan">C₆H₆ — Benzene</span>',
+    termC6h6Sub: '<span class="t-dim">Aromatic structure · Kekulé (1865)</span>',
+    termH2o: '<span class="t-cyan">H₂O — The molecule of life.</span>',
+    termSudo: '<span class="t-red">This system does not require superpowers.</span>',
+    termImport: ['<span class="t-green">Importing gaspar...</span>', '<span class="t-cyan">Loaded:</span> curiosity, persistence, coffee ☕'],
+    termNpm: '<span class="t-red">npm: not found.</span> Try Python.',
+  } : {
+    skills: 'Habilidades',
+    viewSkills: 'Ver habilidades',
+    projects: 'Projetos',
+    viewProjects: 'Ver projetos',
+    history: 'Histórico',
+    viewHistory: 'Ver histórico',
+    back: 'Voltar',
+    backToProfile: 'Voltar ao perfil',
+    pauseAnimAria: 'Pausar animação de fundo',
+    pauseAnimTitle: 'Pausar animação',
+    resumeAnimAria: 'Retomar animação de fundo',
+    resumeAnimTitle: 'Retomar animação',
+    locale: 'pt-BR',
+    listeningNow: 'Gaspar está ouvindo agora',
+    lastPlayed: 'Gaspar ouviu por último',
+    termWelcome: [
+      '<span class="t-green">Arthur Gaspar — Terminal v1.0</span>',
+      '<span class="t-dim">Digite <span class="t-cyan">help</span> para ver os comandos.</span>',
+      '<span class="t-dim">──────────────────────────────</span>',
+    ],
+    termNotFound: cmd => `<span class="t-red">Comando não encontrado: ${cmd}</span>  Digite <span class="t-cyan">help</span>.`,
+    termHelp: [
+      '<span class="t-cyan">Comandos disponíveis:</span>',
+      '  <span class="t-yellow">about</span>      → Sobre mim',
+      '  <span class="t-yellow">projects</span>   → Projetos de pesquisa',
+      '  <span class="t-yellow">skills</span>     → Habilidades',
+      '  <span class="t-yellow">contact</span>    → Contato e redes sociais',
+      '  <span class="t-yellow">github</span>     → Abrir GitHub',
+      '  <span class="t-yellow">lattes</span>     → Abrir Currículo Lattes',
+      '  <span class="t-yellow">clear</span>      → Limpar terminal',
+      '  <span class="t-yellow">exit</span>       → Fechar terminal',
+    ],
+    termAbout: [
+      '<span class="t-green">Arthur Santana Gaspar Lima</span>',
+      'Técnico em Química · IFMA — Campus Imperatriz',
+      'Secretário-Geral do Grêmio Paulo Freire · Pesquisador PIBIC/CNPq',
+      'Interesses: Fitoquímica · Botânica · Programação · Geopolítica',
+    ],
+    termProjects: [
+      '<span class="t-cyan">Projetos de Pesquisa:</span>',
+      '  <span class="t-white">[1]</span> Levantamento Botânico de Plantas Tóxicas · 2024–2025  <span class="t-yellow">✓ 1º Lugar SEMIC</span>',
+      '  <span class="t-white">[2]</span> Atividade Antimicrobiana de Óleos Essenciais · 2026–   <span class="t-green">● Em andamento</span>',
+    ],
+    termSkills: [
+      '<span class="t-cyan">Habilidades:</span>',
+      '  Escrita científica  <span class="t-green">██████████</span> 90%',
+      '  Liderança           <span class="t-green">█████████░</span> 88%',
+      '  Pesquisa            <span class="t-green">████████░░</span> 84%',
+      '  Geopolítica         <span class="t-green">████████░░</span> 80%',
+      '  Python/JS           <span class="t-yellow">██░░░░░░░░</span> 30%',
+    ],
+    termContact: [
+      '<span class="t-cyan">Contato:</span>',
+      '  GitHub    → github.com/gaspararthur',
+      '  LinkedIn  → linkedin.com/in/arthur-santana-gaspar-lima-293b7a251',
+      '  Instagram → @gaspar.arthur_',
+      '  X         → @ogaspar__',
+      '  E-mail    → gaspar.arthur@acad.ifma.edu.br',
+    ],
+    termGithub: '<span class="t-green">Abrindo GitHub...</span>',
+    termLattes: '<span class="t-green">Abrindo Currículo Lattes...</span>',
+    termClear: '<span class="t-red">Terminal limpo. Digite "help" para ver os comandos disponíveis.</span>',
+    termC6h6Title: '<span class="t-cyan">C₆H₆ — Benzeno</span>',
+    termC6h6Sub: '<span class="t-dim">Estrutura aromática · Kekulé (1865)</span>',
+    termH2o: '<span class="t-cyan">H₂O — A molécula da vida.</span>',
+    termSudo: '<span class="t-red">Este sistema não requer superpoderes.</span>',
+    termImport: ['<span class="t-green">Importando gaspar...</span>', '<span class="t-cyan">Loaded:</span> curiosidade, persistência, café ☕'],
+    termNpm: '<span class="t-red">npm: não encontrado.</span> Tente Python.',
+  };
 
   // ════════════════════════════════════════════════════════════
   // 1. TROCA DE TELAS (bio / projetos / habilidades / histórico)
@@ -71,7 +211,7 @@ const COUNTER_KEY       = 'visitas';
   }
 
   function clearProjectsHash() {
-    if (window.location.hash !== '#projetos') return;
+    if (window.location.hash !== '#projetos' && window.location.hash !== '#projects') return;
     window.history.replaceState(null, '', window.location.pathname + window.location.search);
   }
 
@@ -81,37 +221,37 @@ const COUNTER_KEY       = 'visitas';
   }
 
   function syncNav() {
-    btnSkillsLabel.textContent = 'Habilidades';
-    btnSkills.setAttribute('aria-label', 'Ver habilidades');
+    btnSkillsLabel.textContent = i18n.skills;
+    btnSkills.setAttribute('aria-label', i18n.viewSkills);
     btnSkills.classList.remove('active');
-    btnProjectsLabel.textContent = 'Projetos';
-    btnProjects.setAttribute('aria-label', 'Ver projetos');
+    btnProjectsLabel.textContent = i18n.projects;
+    btnProjects.setAttribute('aria-label', i18n.viewProjects);
     btnProjects.classList.remove('active');
     btnSwitch.style.flexDirection = '';
 
     if (currentScreen === 'bio') {
-      btnLabel.textContent = 'Histórico';
+      btnLabel.textContent = i18n.history;
       btnIcon.className    = 'fa-solid fa-arrow-right';
-      btnSwitch.setAttribute('aria-label', 'Ver histórico');
+      btnSwitch.setAttribute('aria-label', i18n.viewHistory);
     } else if (currentScreen === 'projects') {
-      btnProjectsLabel.textContent = 'Voltar';
-      btnProjects.setAttribute('aria-label', 'Voltar ao perfil');
+      btnProjectsLabel.textContent = i18n.back;
+      btnProjects.setAttribute('aria-label', i18n.backToProfile);
       btnProjects.classList.add('active');
-      btnLabel.textContent = 'Histórico';
+      btnLabel.textContent = i18n.history;
       btnIcon.className    = 'fa-solid fa-arrow-right';
-      btnSwitch.setAttribute('aria-label', 'Ver histórico');
+      btnSwitch.setAttribute('aria-label', i18n.viewHistory);
     } else if (currentScreen === 'skills') {
-      btnSkillsLabel.textContent = 'Voltar';
-      btnSkills.setAttribute('aria-label', 'Voltar ao perfil');
+      btnSkillsLabel.textContent = i18n.back;
+      btnSkills.setAttribute('aria-label', i18n.backToProfile);
       btnSkills.classList.add('active');
-      btnLabel.textContent = 'Histórico';
+      btnLabel.textContent = i18n.history;
       btnIcon.className    = 'fa-solid fa-arrow-right';
-      btnSwitch.setAttribute('aria-label', 'Ver histórico');
+      btnSwitch.setAttribute('aria-label', i18n.viewHistory);
     } else if (currentScreen === 'links') {
-      btnLabel.textContent = 'Voltar';
+      btnLabel.textContent = i18n.back;
       btnIcon.className    = 'fa-solid fa-arrow-left';
       btnSwitch.style.flexDirection = 'row-reverse';
-      btnSwitch.setAttribute('aria-label', 'Voltar ao perfil');
+      btnSwitch.setAttribute('aria-label', i18n.backToProfile);
     }
   }
 
@@ -131,7 +271,7 @@ const COUNTER_KEY       = 'visitas';
   });
 
   function syncScreenWithHash(options = {}) {
-    if (window.location.hash === '#projetos') {
+    if (window.location.hash === '#projetos' || window.location.hash === '#projects') {
       goTo('projects', options);
     } else if (currentScreen === 'projects') {
       goTo('bio', options);
@@ -314,14 +454,14 @@ const COUNTER_KEY       = 'visitas';
     if (running) {
       rafId = requestAnimationFrame(animate);
       animIcon.className = 'fa-solid fa-pause';
-      animBtn.setAttribute('aria-label', 'Pausar animação de fundo');
-      animBtn.setAttribute('title', 'Pausar animação');
+      animBtn.setAttribute('aria-label', i18n.pauseAnimAria);
+      animBtn.setAttribute('title', i18n.pauseAnimTitle);
     } else {
       cancelAnimationFrame(rafId);
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       animIcon.className = 'fa-solid fa-play';
-      animBtn.setAttribute('aria-label', 'Retomar animação de fundo');
-      animBtn.setAttribute('title', 'Retomar animação');
+      animBtn.setAttribute('aria-label', i18n.resumeAnimAria);
+      animBtn.setAttribute('title', i18n.resumeAnimTitle);
     }
   });
 
@@ -337,7 +477,7 @@ const COUNTER_KEY       = 'visitas';
       const res  = await fetch(`https://api.counterapi.dev/v1/${COUNTER_NAMESPACE}/${COUNTER_KEY}/hit`);
       const data = await res.json();
       if (data && typeof data.count === 'number') {
-        visitorEl.textContent = data.count.toLocaleString('pt-BR');
+        visitorEl.textContent = data.count.toLocaleString(i18n.locale);
       }
     } catch (_) {
       visitorEl.textContent = '—';
@@ -412,11 +552,11 @@ const COUNTER_KEY       = 'visitas';
       }
 
       if (isPlaying) {
-        spotifyStatus.textContent = 'Gaspar está ouvindo agora';
+        spotifyStatus.textContent = i18n.listeningNow;
         spotifyStatus.classList.remove('last-played');
         spotifyBars.classList.add('playing');
       } else {
-        spotifyStatus.textContent = 'Gaspar ouviu por último';
+        spotifyStatus.textContent = i18n.lastPlayed;
         spotifyStatus.classList.add('last-played');
         spotifyBars.classList.remove('playing');
       }
@@ -480,56 +620,23 @@ const COUNTER_KEY       = 'visitas';
   const terminalInput  = document.getElementById('terminal-input');
 
   const T_CMDS = {
-    help: () => [
-      '<span class="t-cyan">Comandos disponíveis:</span>',
-      '  <span class="t-yellow">about</span>      → Sobre mim',
-      '  <span class="t-yellow">projects</span>   → Projetos de pesquisa',
-      '  <span class="t-yellow">skills</span>     → Habilidades',
-      '  <span class="t-yellow">contact</span>    → Contato e redes sociais',
-      '  <span class="t-yellow">github</span>     → Abrir GitHub',
-      '  <span class="t-yellow">lattes</span>     → Abrir Currículo Lattes',
-      '  <span class="t-yellow">clear</span>      → Limpar terminal',
-      '  <span class="t-yellow">exit</span>       → Fechar terminal',
-    ],
-    about: () => [
-      '<span class="t-green">Arthur Santana Gaspar Lima</span>',
-      'Técnico em Química · IFMA — Campus Imperatriz',
-      'Secretário-Geral do Grêmio Paulo Freire · Pesquisador PIBIC/CNPq',
-      'Interesses: Fitoquímica · Botânica · Programação · Geopolítica',
-    ],
+    help: () => i18n.termHelp,
+    about: () => i18n.termAbout,
     whoami: () => T_CMDS.about(),
-    projects: () => [
-      '<span class="t-cyan">Projetos de Pesquisa:</span>',
-      '  <span class="t-white">[1]</span> Levantamento Botânico de Plantas Tóxicas · 2024–2025  <span class="t-yellow">✓ 1º Lugar SEMIC</span>',
-      '  <span class="t-white">[2]</span> Atividade Antimicrobiana de Óleos Essenciais · 2026–   <span class="t-green">● Em andamento</span>',
-    ],
-    skills: () => [
-      '<span class="t-cyan">Habilidades:</span>',
-      '  Escrita científica  <span class="t-green">██████████</span> 90%',
-      '  Liderança           <span class="t-green">█████████░</span> 88%',
-      '  Pesquisa            <span class="t-green">████████░░</span> 84%',
-      '  Geopolítica         <span class="t-green">████████░░</span> 80%',
-      '  Python/JS           <span class="t-yellow">██░░░░░░░░</span> 30%',
-    ],
-    contact: () => [
-      '<span class="t-cyan">Contato:</span>',
-      '  GitHub    → github.com/gaspararthur',
-      '  LinkedIn  → linkedin.com/in/arthur-santana-gaspar-lima-293b7a251',
-      '  Instagram → @gaspar.arthur_',
-      '  X         → @ogaspar__',
-      '  E-mail    → gaspar.arthur@acad.ifma.edu.br',
-    ],
-    github:  () => { window.open('https://github.com/gaspararthur','_blank'); return ['<span class="t-green">Abrindo GitHub...</span>']; },
-    lattes:  () => { window.open('http://lattes.cnpq.br/1517261797918288','_blank'); return ['<span class="t-green">Abrindo Currículo Lattes...</span>']; },
-    clear:   () => { terminalOutput.innerHTML = ''; return ['<span class="t-red">Terminal limpo. Digite "help" para ver os comandos disponíveis.</span>'];},
+    projects: () => i18n.termProjects,
+    skills: () => i18n.termSkills,
+    contact: () => i18n.termContact,
+    github:  () => { window.open('https://github.com/gaspararthur','_blank'); return [i18n.termGithub]; },
+    lattes:  () => { window.open('http://lattes.cnpq.br/1517261797918288','_blank'); return [i18n.termLattes]; },
+    clear:   () => { terminalOutput.innerHTML = ''; return [i18n.termClear];},
     exit:    () => { closeTerminal(); return null; },
     // Easter eggs
-    'c6h6':           () => ['<span class="t-cyan">C₆H₆ — Benzeno</span>','    \\   /','  — C = C —',' /         \\','C           C',' \\         /','  — C = C —','    /   \\','<span class="t-dim">Estrutura aromática · Kekulé (1865)</span>'],
-    'h2o':            () => ['  H   H','   \\ /','    O','<span class="t-cyan">H₂O — A molécula da vida.</span>'],
-    'sudo':           () => ['<span class="t-red">Este sistema não requer superpoderes.</span>'],
-    'import gaspar':  () => ['<span class="t-green">Importando gaspar...</span>','<span class="t-cyan">Loaded:</span> curiosidade, persistência, café ☕'],
+    'c6h6':           () => [i18n.termC6h6Title,'    \\   /','  — C = C —',' /         \\','C           C',' \\         /','  — C = C —','    /   \\',i18n.termC6h6Sub],
+    'h2o':            () => ['  H   H','   \\ /','    O',i18n.termH2o],
+    'sudo':           () => [i18n.termSudo],
+    'import gaspar':  () => i18n.termImport,
     'print("hello")': () => ['<span class="t-green">Hello, World! 🌎</span>'],
-    'npm start':      () => ['<span class="t-red">npm: não encontrado.</span> Tente Python.'],
+    'npm start':      () => [i18n.termNpm],
   };
 
   function tPrint(lines) {
@@ -558,7 +665,7 @@ const COUNTER_KEY       = 'visitas';
     if (fn) {
       tPrint(fn());
     } else {
-      tPrint([`<span class="t-red">Comando não encontrado: ${cmd}</span>  Digite <span class="t-cyan">help</span>.`]);
+      tPrint([i18n.termNotFound(cmd)]);
     }
     terminalOutput.scrollTop = terminalOutput.scrollHeight;
   }
@@ -567,11 +674,7 @@ const COUNTER_KEY       = 'visitas';
     terminalModal.classList.add('open');
     terminalModal.setAttribute('aria-hidden','false');
     if (!terminalOutput.children.length) {
-      tPrint([
-        '<span class="t-green">Arthur Gaspar — Terminal v1.0</span>',
-        '<span class="t-dim">Digite <span class="t-cyan">help</span> para ver os comandos.</span>',
-        '<span class="t-dim">──────────────────────────────</span>',
-      ]);
+      tPrint(i18n.termWelcome);
     }
     setTimeout(() => terminalInput.focus(), 80);
   }
