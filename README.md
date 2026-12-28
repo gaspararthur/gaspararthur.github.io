@@ -6,3 +6,4 @@ Se precisar se comunicar comigo, me mande uma mensagem no Discord!
 gaspar.arthur_
 
 Meu e-mail pessoal: contato.gaspararthur@gmail.com
+Para contato acadêmico: gaspar.arthur@acad.ifma.edu.br
