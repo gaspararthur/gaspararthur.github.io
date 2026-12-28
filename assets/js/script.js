@@ -35,6 +35,7 @@ const COUNTER_KEY       = 'visitas';
     locale: 'en-US',
     listeningNow: 'Gaspar is listening now',
     lastPlayed: 'Gaspar last listened to',
+    copiedEmail: 'Email copied!',
     termWelcome: [
       '<span class="t-green">Arthur Gaspar — Terminal v1.0</span>',
       '<span class="t-dim">Type <span class="t-cyan">help</span> to see available commands.</span>',
@@ -44,7 +45,7 @@ const COUNTER_KEY       = 'visitas';
     termHelp: [
       '<span class="t-cyan">Available commands:</span>',
       '  <span class="t-yellow">about</span>      → About me',
-      '  <span class="t-yellow">projects</span>   → Research projects',
+      '  <span class="t-yellow">projects</span>   → Projects &amp; research',
       '  <span class="t-yellow">skills</span>     → Skills',
       '  <span class="t-yellow">contact</span>    → Contact &amp; social links',
       '  <span class="t-yellow">github</span>     → Open GitHub',
@@ -54,13 +55,17 @@ const COUNTER_KEY       = 'visitas';
     ],
     termAbout: [
       '<span class="t-green">Arthur Santana Gaspar Lima</span>',
-      'Chemistry Technician Student · IFMA — Imperatriz Campus',
-      'Secretary-General of Grêmio Paulo Freire · PIBIC/CNPq Researcher',
-      'Interests: Phytochemistry · Botany · Programming · Geopolitics',
+      'Chemistry Technician, researcher, and technology enthusiast.',
+      'IFMA — Imperatriz Campus · PIBIC/CNPq · Grêmio Paulo Freire',
+      'Interests: Science · Education · Technology · Geopolitics',
     ],
     termProjects: [
-      '<span class="t-cyan">Research Projects:</span>',
-      '  <span class="t-white">[1]</span> Botanical Survey of Toxic Plants · 2024–2025  <span class="t-yellow">✓ 1st Place SEMIC</span>',
+      '<span class="t-cyan">Featured &amp; Technology:</span>',
+      '  <span class="t-white">[*]</span> Trilha ENEM · 2026–            <span class="t-green">● Live online</span>',
+      '  <span class="t-white">[·]</span> Skylix Network · 2025–         <span class="t-dim">In development</span>',
+      '  <span class="t-white">[·]</span> Mais Digital · 2026–           <span class="t-dim">In development</span>',
+      '<span class="t-cyan">Scientific Initiation (PIBIC):</span>',
+      '  <span class="t-white">[1]</span> Botanical Survey of Toxic Plants · 2024–2025  <span class="t-yellow">✓ 1st Place IC Seminar</span>',
       '  <span class="t-white">[2]</span> Antimicrobial Activity of Essential Oils · 2026–   <span class="t-green">● Ongoing</span>',
     ],
     termSkills: [
@@ -69,7 +74,7 @@ const COUNTER_KEY       = 'visitas';
       '  Leadership          <span class="t-green">█████████░</span> 88%',
       '  Research            <span class="t-green">████████░░</span> 84%',
       '  Geopolitics         <span class="t-green">████████░░</span> 80%',
-      '  Python/JS           <span class="t-yellow">██░░░░░░░░</span> 30%',
+      '  Python/JS/TS        <span class="t-yellow">██░░░░░░░░</span> 30%',
     ],
     termContact: [
       '<span class="t-cyan">Contact:</span>',
@@ -77,7 +82,8 @@ const COUNTER_KEY       = 'visitas';
       '  LinkedIn  → linkedin.com/in/arthur-santana-gaspar-lima-293b7a251',
       '  Instagram → @gaspar.arthur_',
       '  X         → @ogaspar__',
-      '  E-mail    → gaspar.arthur@acad.ifma.edu.br',
+      '  E-mail    → gaspar.arthur@acad.ifma.edu.br (academic)',
+      '  E-mail    → contato.gaspararthur@gmail.com (personal)',
     ],
     termGithub: '<span class="t-green">Opening GitHub...</span>',
     termLattes: '<span class="t-green">Opening Lattes CV...</span>',
@@ -104,6 +110,7 @@ const COUNTER_KEY       = 'visitas';
     locale: 'pt-BR',
     listeningNow: 'Gaspar está ouvindo agora',
     lastPlayed: 'Gaspar ouviu por último',
+    copiedEmail: 'E-mail copiado!',
     termWelcome: [
       '<span class="t-green">Arthur Gaspar — Terminal v1.0</span>',
       '<span class="t-dim">Digite <span class="t-cyan">help</span> para ver os comandos.</span>',
@@ -113,7 +120,7 @@ const COUNTER_KEY       = 'visitas';
     termHelp: [
       '<span class="t-cyan">Comandos disponíveis:</span>',
       '  <span class="t-yellow">about</span>      → Sobre mim',
-      '  <span class="t-yellow">projects</span>   → Projetos de pesquisa',
+      '  <span class="t-yellow">projects</span>   → Projetos e pesquisa',
       '  <span class="t-yellow">skills</span>     → Habilidades',
       '  <span class="t-yellow">contact</span>    → Contato e redes sociais',
       '  <span class="t-yellow">github</span>     → Abrir GitHub',
@@ -123,13 +130,17 @@ const COUNTER_KEY       = 'visitas';
     ],
     termAbout: [
       '<span class="t-green">Arthur Santana Gaspar Lima</span>',
-      'Técnico em Química · IFMA — Campus Imperatriz',
-      'Secretário-Geral do Grêmio Paulo Freire · Pesquisador PIBIC/CNPq',
-      'Interesses: Fitoquímica · Botânica · Programação · Geopolítica',
+      'Técnico em Química, pesquisador e entusiasta de tecnologia.',
+      'IFMA — Campus Imperatriz · PIBIC/CNPq · Grêmio Paulo Freire',
+      'Interesses: Ciência · Educação · Tecnologia · Geopolítica',
     ],
     termProjects: [
-      '<span class="t-cyan">Projetos de Pesquisa:</span>',
-      '  <span class="t-white">[1]</span> Levantamento Botânico de Plantas Tóxicas · 2024–2025  <span class="t-yellow">✓ 1º Lugar SEMIC</span>',
+      '<span class="t-cyan">Destaque e Tecnologia:</span>',
+      '  <span class="t-white">[*]</span> Trilha ENEM · 2026–            <span class="t-green">● Disponível online</span>',
+      '  <span class="t-white">[·]</span> Skylix Network · 2025–         <span class="t-dim">Em desenvolvimento</span>',
+      '  <span class="t-white">[·]</span> Mais Digital · 2026–           <span class="t-dim">Em desenvolvimento</span>',
+      '<span class="t-cyan">Iniciação Científica (PIBIC):</span>',
+      '  <span class="t-white">[1]</span> Levantamento Botânico de Plantas Tóxicas · 2024–2025  <span class="t-yellow">✓ 1º Lugar Seminário de IC</span>',
       '  <span class="t-white">[2]</span> Atividade Antimicrobiana de Óleos Essenciais · 2026–   <span class="t-green">● Em andamento</span>',
     ],
     termSkills: [
@@ -138,7 +149,7 @@ const COUNTER_KEY       = 'visitas';
       '  Liderança           <span class="t-green">█████████░</span> 88%',
       '  Pesquisa            <span class="t-green">████████░░</span> 84%',
       '  Geopolítica         <span class="t-green">████████░░</span> 80%',
-      '  Python/JS           <span class="t-yellow">██░░░░░░░░</span> 30%',
+      '  Python/JS/TS        <span class="t-yellow">██░░░░░░░░</span> 30%',
     ],
     termContact: [
       '<span class="t-cyan">Contato:</span>',
@@ -146,7 +157,8 @@ const COUNTER_KEY       = 'visitas';
       '  LinkedIn  → linkedin.com/in/arthur-santana-gaspar-lima-293b7a251',
       '  Instagram → @gaspar.arthur_',
       '  X         → @ogaspar__',
-      '  E-mail    → gaspar.arthur@acad.ifma.edu.br',
+      '  E-mail    → gaspar.arthur@acad.ifma.edu.br (acadêmico)',
+      '  E-mail    → contato.gaspararthur@gmail.com (pessoal)',
     ],
     termGithub: '<span class="t-green">Abrindo GitHub...</span>',
     termLattes: '<span class="t-green">Abrindo Currículo Lattes...</span>',
@@ -486,13 +498,50 @@ const COUNTER_KEY       = 'visitas';
   fetchVisits();
 
   // ════════════════════════════════════════════════════════════
-  // 6. ESTATÍSTICAS — ANIMAÇÃO DE CONTAGEM (ativada ao abrir modal)
+  // 6. CONTADORES SINCRONIZADOS & ANIMAÇÃO DE CONTAGEM
   // ════════════════════════════════════════════════════════════
-  function countUp(el) {
+  function syncCounters() {
+    const counts = {
+      research:   document.querySelectorAll('#screen-projects [data-kind="research"]').length,
+      tech:       document.querySelectorAll('#screen-projects [data-kind="tech"]').length,
+      events:     document.querySelectorAll('#parts-list .part-card').length,
+      milestones: document.querySelectorAll('#traj .traj-item').length,
+      awards:     document.querySelectorAll('#traj .traj-medal').length,
+      languages:  document.querySelectorAll('[data-programming-lang]').length,
+    };
+
+    document.querySelectorAll('[data-count]').forEach(el => {
+      const key = el.dataset.count;
+      if (!(key in counts)) return;
+      const val = counts[key];
+      if (el.hasAttribute('data-target')) {
+        el.dataset.target = String(val);
+        if (el.dataset.done) el.textContent = String(val);
+      } else {
+        el.textContent = String(val);
+      }
+    });
+
+    // Sincroniza contadores dos filtros de participações
+    const partCards = Array.from(document.querySelectorAll('#parts-list .part-card'));
+    document.querySelectorAll('#parts-filters .parts-filter').forEach(btn => {
+      const badge = btn.querySelector('.pf-count');
+      if (!badge) return;
+      const filter = btn.getAttribute('data-filter');
+      const total = filter === 'all'
+        ? partCards.length
+        : partCards.filter(c => c.getAttribute('data-type') === filter).length;
+      badge.textContent = String(total);
+    });
+  }
+  syncCounters();
+
+  function countUp(el, duration = 1000) {
+    if (el.dataset.done) return;
+    el.dataset.done = '1';
     const target = parseInt(el.dataset.target, 10);
     if (!target) { el.textContent = '0'; return; }
-    const duration = 1400;
-    const start    = performance.now();
+    const start = performance.now();
     el.textContent = '0';
     function tick(now) {
       const t    = Math.min((now - start) / duration, 1);
@@ -505,8 +554,9 @@ const COUNTER_KEY       = 'visitas';
 
   let statsAnimated = false;
   function triggerCountUp() {
+    syncCounters();
     if (statsAnimated) return;
-    document.querySelectorAll('#modal-stats .stat-number').forEach(countUp);
+    document.querySelectorAll('#modal-stats .stat-number').forEach(el => countUp(el, 1400));
     statsAnimated = true;
   }
 
@@ -517,29 +567,83 @@ const COUNTER_KEY       = 'visitas';
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal('stats'); }
   });
 
+  // Botões de copiar e-mail
+  document.querySelectorAll('[data-copy]').forEach(btn => {
+    const labelEl = btn.querySelector('.copy-label');
+    const iconEl  = btn.querySelector('i');
+    const originalText = labelEl ? labelEl.textContent : '';
+    const originalIcon = iconEl ? iconEl.className : '';
+    let copyTimer = null;
+
+    btn.addEventListener('click', async () => {
+      const text = btn.dataset.copy;
+      if (!text) return;
+      let ok = false;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+          ok = true;
+        }
+      } catch (_) {}
+      if (!ok) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); ok = true; } catch (_) {}
+        document.body.removeChild(ta);
+      }
+      if (!ok) return;
+
+      window.clearTimeout(copyTimer);
+      btn.classList.add('copied');
+      if (labelEl) labelEl.textContent = i18n.copiedEmail;
+      if (iconEl)  iconEl.className = 'fa-solid fa-check';
+      copyTimer = window.setTimeout(() => {
+        btn.classList.remove('copied');
+        if (labelEl) labelEl.textContent = originalText;
+        if (iconEl)  iconEl.className = originalIcon;
+      }, 2000);
+    });
+  });
+
   // ════════════════════════════════════════════════════════════
   // 7. SPOTIFY / LAST.FM — NOW PLAYING
   // ════════════════════════════════════════════════════════════
-  const spotifyWidget = document.getElementById('spotify-widget');
-  const spotifyArt    = document.getElementById('spotify-art');
-  const spotifyBars   = document.getElementById('spotify-bars');
-  const spotifyStatus = document.getElementById('spotify-status');
-  const spotifyTrack  = document.getElementById('spotify-track');
-  const spotifyArtist = document.getElementById('spotify-artist');
+  const spotifyWidget  = document.getElementById('spotify-widget');
+  const spotifyArtWrap = spotifyWidget ? spotifyWidget.querySelector('.spotify-art-wrap') : null;
+  const spotifyArt     = document.getElementById('spotify-art');
+  const spotifyBars    = document.getElementById('spotify-bars');
+  const spotifyStatus  = document.getElementById('spotify-status');
+  const spotifyTrack   = document.getElementById('spotify-track');
+  const spotifyArtist  = document.getElementById('spotify-artist');
+
+  if (spotifyArt && spotifyArtWrap) {
+    spotifyArt.addEventListener('error', () => {
+      spotifyArt.hidden = true;
+      spotifyArtWrap.hidden = true;
+    });
+  }
 
   async function fetchNowPlaying() {
-    if (!LASTFM_USER || !LASTFM_API_KEY) return;
+    if (!LASTFM_USER || !LASTFM_API_KEY || !spotifyWidget) return;
     try {
       const url  = `https://ws.audioscrobbler.com/2.0/?method=user.getrecenttracks&user=${LASTFM_USER}&api_key=${LASTFM_API_KEY}&format=json&limit=1`;
       const res  = await fetch(url);
       const data = await res.json();
       const track = data?.recenttracks?.track?.[0];
-      if (!track) return;
+      if (!track) { spotifyWidget.hidden = true; return; }
 
       const isPlaying = track['@attr']?.nowplaying === 'true';
       const name      = track.name || '—';
       const artist    = track.artist?.['#text'] || '—';
-      const art       = track.image?.find(i => i.size === 'medium')?.['#text'] || '';
+      const imgs      = Array.isArray(track.image) ? track.image : [];
+      const art       = imgs.find(i => i.size === 'large')?.['#text']
+                     || imgs.find(i => i.size === 'medium')?.['#text']
+                     || imgs.find(i => i['#text'])?.['#text']
+                     || '';
 
       spotifyTrack.textContent  = name;
       spotifyArtist.textContent = artist;
@@ -547,8 +651,11 @@ const COUNTER_KEY       = 'visitas';
       if (art) {
         spotifyArt.src = art;
         spotifyArt.hidden = false;
+        if (spotifyArtWrap) spotifyArtWrap.hidden = false;
       } else {
+        spotifyArt.removeAttribute('src');
         spotifyArt.hidden = true;
+        if (spotifyArtWrap) spotifyArtWrap.hidden = true;
       }
 
       if (isPlaying) {
@@ -584,23 +691,9 @@ const COUNTER_KEY       = 'visitas';
   // ════════════════════════════════════════════════════════════
   // 9. CONTADORES ANIMADOS (tela projetos)
   // ════════════════════════════════════════════════════════════
-  function countUp(el) {
-    if (el.dataset.done) return;
-    el.dataset.done = '1';
-    const target = parseInt(el.dataset.target, 10);
-    if (!target) return;
-    const duration = 1000;
-    const start = performance.now();
-    (function tick(now) {
-      const t = Math.min((now - start) / duration, 1);
-      const ease = 1 - Math.pow(1 - t, 3);
-      el.textContent = Math.round(target * ease);
-      if (t < 1) requestAnimationFrame(tick);
-    })(start);
-  }
-
   function animateProjCounters() {
-    document.querySelectorAll('#screen-projects .proj-stat-num').forEach(countUp);
+    syncCounters();
+    document.querySelectorAll('#screen-projects .proj-stat-num').forEach(el => countUp(el, 1000));
   }
 
   // ════════════════════════════════════════════════════════════
