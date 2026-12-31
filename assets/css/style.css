@@ -2643,22 +2643,106 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
+    padding: 1.5rem;
     transition: opacity 0.45s ease;
 }
 .loading-screen.fade-out { opacity: 0; pointer-events: none; }
+
+.loading-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.4rem;
+    text-align: center;
+}
 
 .loading-logo {
     font-family: 'Playfair Display', Georgia, serif;
     font-style: italic;
     font-weight: 700;
     font-size: 3.5rem;
+    line-height: 1;
     color: #009aa6;
     animation: loading-pulse 1s ease infinite;
+    transition: opacity 0.35s ease, transform 0.35s var(--ease-out);
+}
+.loading-screen.lang-ready .loading-logo {
+    animation: none;
+    opacity: 1;
+    transform: scale(1);
+}
+
+.loading-lang[hidden] { display: none; }
+.loading-lang {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.95rem;
+    animation: loading-fade-up 0.4s var(--ease-out) both;
+}
+
+.loading-lang-label {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-3);
+}
+
+.loading-lang-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.loading-lang-btn {
+    min-width: 148px;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 0.85rem 1.35rem;
+    border-radius: 10px;
+    border: 1px solid #222;
+    background: #101012;
+    color: var(--text-1);
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s, transform 0.2s var(--ease-out), box-shadow 0.2s;
+}
+.loading-lang-btn:hover {
+    background: #14191b;
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 154, 166, 0.16);
+}
+.loading-lang-btn:focus-visible {
+    outline: 2px solid var(--accent-strong);
+    outline-offset: 2px;
+}
+
+.loading-lang-name {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--text-1);
+}
+
+.loading-lang-code {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    color: var(--accent-strong);
 }
 
 @keyframes loading-pulse {
     0%, 100% { opacity: 0.25; transform: scale(0.94); }
     50%       { opacity: 1;    transform: scale(1); }
+}
+
+@keyframes loading-fade-up {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
 }
 
 /* ── Ações da apresentação (contato) ───────────────────── */

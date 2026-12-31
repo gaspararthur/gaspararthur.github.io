@@ -1422,8 +1422,23 @@
     </button>
 
     <!-- Loading screen -->
-    <div id="loading-screen" class="loading-screen">
-        <div class="loading-logo">A</div>
+    <div id="loading-screen" class="loading-screen" role="dialog" aria-modal="true" aria-label="Selecionar idioma / Choose language">
+        <div class="loading-inner">
+            <div class="loading-logo">A</div>
+            <div class="loading-lang" id="loading-lang" hidden>
+                <p class="loading-lang-label">Selecione o idioma · Choose your language</p>
+                <div class="loading-lang-actions">
+                    <button type="button" class="loading-lang-btn" data-select-lang="pt" data-href="index.html">
+                        <span class="loading-lang-name">Português</span>
+                        <span class="loading-lang-code">PT-BR</span>
+                    </button>
+                    <button type="button" class="loading-lang-btn" data-select-lang="en" data-href="en/index.html">
+                        <span class="loading-lang-name">English</span>
+                        <span class="loading-lang-code">EN</span>
+                    </button>
+                </div>
+            </div>
+        </div>
     </div>
 
     <script src="assets/js/script.js"></script>

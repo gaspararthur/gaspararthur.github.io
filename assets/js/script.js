@@ -678,14 +678,67 @@ const COUNTER_KEY       = 'visitas';
   setInterval(fetchNowPlaying, 30_000);
 
   // ════════════════════════════════════════════════════════════
-  // 8. LOADING SCREEN
+  // 8. LOADING SCREEN + SELETOR DE IDIOMA
   // ════════════════════════════════════════════════════════════
+  const LANG_KEY = 'gaspar_site_lang';
+  const currentLang = isEn ? 'en' : 'pt';
+
+  function getSavedLang() {
+    try { return sessionStorage.getItem(LANG_KEY); } catch (_) { return null; }
+  }
+  function saveLang(lang) {
+    try { sessionStorage.setItem(LANG_KEY, lang); } catch (_) {}
+  }
+
+  // Trocar idioma pela barra superior registra a escolha na sessão
+  document.querySelectorAll('.lang-switch').forEach(link => {
+    link.addEventListener('click', () => {
+      saveLang(isEn ? 'pt' : 'en');
+    });
+  });
+
   const loadingScreen = document.getElementById('loading-screen');
+  const loadingLang   = document.getElementById('loading-lang');
+
   if (loadingScreen) {
-    setTimeout(() => {
+    const dismissLoading = () => {
       loadingScreen.classList.add('fade-out');
       setTimeout(() => { loadingScreen.style.display = 'none'; }, 460);
-    }, 700);
+    };
+
+    const savedLang = getSavedLang();
+    if (!savedLang && loadingLang) {
+      setTimeout(() => {
+        loadingLang.hidden = false;
+        loadingScreen.classList.add('lang-ready');
+      }, 320);
+
+      loadingLang.querySelectorAll('[data-select-lang]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const chosen = btn.dataset.selectLang;
+          const href   = btn.dataset.href;
+          saveLang(chosen);
+          if (chosen === currentLang) {
+            dismissLoading();
+          } else if (href) {
+            loadingScreen.classList.remove('lang-ready');
+            loadingLang.hidden = true;
+            window.location.href = href + window.location.hash;
+          }
+        });
+      });
+
+      const onSplashKey = e => {
+        if (e.key === 'Escape' && loadingScreen.style.display !== 'none') {
+          saveLang(currentLang);
+          dismissLoading();
+          document.removeEventListener('keydown', onSplashKey);
+        }
+      };
+      document.addEventListener('keydown', onSplashKey);
+    } else {
+      setTimeout(dismissLoading, 600);
+    }
   }
 
   // ════════════════════════════════════════════════════════════
